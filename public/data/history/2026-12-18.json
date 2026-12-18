@@ -1,0 +1,6359 @@
+{
+  "schema_version": 3,
+  "run_id": "20261218T134648Z",
+  "generated_at": "2026-12-18T13:46:48.235743+00:00",
+  "is_demo": false,
+  "market": {
+    "session": "premarket",
+    "as_of_et": "2026-12-18T08:46:48.235743-05:00",
+    "next_scheduled_refresh": "One premarket report between 5:30 and 9:20 AM ET on weekdays"
+  },
+  "summary": {
+    "headline": "3 high-priority source items need review before the open.",
+    "detail": "Constructive trends: MU, META, AVGO, AMZN. Top mechanical setup: META (92/100). The scan includes 22 international item(s). 10 recent market video(s) were indexed.",
+    "risk_level": "high",
+    "constructive_count": 4,
+    "holdings_count": 10,
+    "candidate_count": 5,
+    "disclaimer": "Decision-support only. This is not personalized investment advice and no order is placed."
+  },
+  "quality": {
+    "score": 100,
+    "source_count": 70,
+    "price_coverage_pct": 100,
+    "news_coverage_pct": 100,
+    "feed_coverage_pct": 100,
+    "global_market_coverage_pct": 100,
+    "publisher_count": 17,
+    "provider_warning_count": 10,
+    "provider_warnings": [
+      "MU: SEC filings unavailable: HTTPError",
+      "META: SEC filings unavailable: HTTPError",
+      "AVGO: SEC filings unavailable: HTTPError",
+      "AMZN: SEC filings unavailable: HTTPError",
+      "SNDK: SEC filings unavailable: HTTPError",
+      "GOOGL: SEC filings unavailable: HTTPError",
+      "TSLA: SEC filings unavailable: HTTPError",
+      "AAPL: SEC filings unavailable: HTTPError",
+      "NVDA: SEC filings unavailable: HTTPError",
+      "MSFT: SEC filings unavailable: HTTPError"
+    ],
+    "age_minutes": 0,
+    "stale": false,
+    "warnings": [
+      "10 provider warning(s) were recorded."
+    ]
+  },
+  "risk": {
+    "level": "high",
+    "high_risk_tickers": [
+      "MU",
+      "AVGO",
+      "SNDK",
+      "GOOGL",
+      "NVDA"
+    ],
+    "earnings_cluster": [],
+    "notes": [
+      "High or unknown event risk: MU, AVGO, SNDK, GOOGL, NVDA.",
+      "Allocation caps are volatility heuristics for research, not personalized sizing advice."
+    ]
+  },
+  "alerts": [
+    {
+      "ticker": "AVGO",
+      "severity": "high",
+      "type": "price",
+      "title": "Large one-session move: +7.9%",
+      "detail": "Check the linked news and filings for a company-specific cause."
+    },
+    {
+      "ticker": "GOOGL",
+      "severity": "high",
+      "type": "price",
+      "title": "Large one-session move: +5.2%",
+      "detail": "Check the linked news and filings for a company-specific cause."
+    },
+    {
+      "ticker": "MU",
+      "severity": "high",
+      "type": "price",
+      "title": "Large one-session move: +7.2%",
+      "detail": "Check the linked news and filings for a company-specific cause."
+    },
+    {
+      "ticker": "MU",
+      "severity": "high",
+      "type": "volatility",
+      "title": "Daily range is elevated at 7.3%",
+      "detail": "Wide average ranges increase gap and stop-loss risk; review exposure before adding risk."
+    },
+    {
+      "ticker": "NVDA",
+      "severity": "high",
+      "type": "price",
+      "title": "Large one-session move: +11.8%",
+      "detail": "Check the linked news and filings for a company-specific cause."
+    },
+    {
+      "ticker": "NVDA",
+      "severity": "high",
+      "type": "volatility",
+      "title": "Daily range is elevated at 7.0%",
+      "detail": "Wide average ranges increase gap and stop-loss risk; review exposure before adding risk."
+    },
+    {
+      "ticker": "SNDK",
+      "severity": "high",
+      "type": "volatility",
+      "title": "Daily range is elevated at 10.6%",
+      "detail": "Wide average ranges increase gap and stop-loss risk; review exposure before adding risk."
+    }
+  ],
+  "intelligence": {
+    "headline": "3 source items need a closer look before the open.",
+    "digest": [
+      "22 Asia/international headlines are in the review window.",
+      "10 recent market videos were indexed; titles are triaged without copying transcripts.",
+      "Fresh coverage mentions AAPL, AMZN, AVGO, META, MSFT, MU.",
+      "Most active theme: Semiconductors (13 items)."
+    ],
+    "review_queue": [
+      {
+        "id": "fbbe6d95fb02",
+        "title": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook",
+        "summary": "CNA Business published a recent Asia report about semiconductors involving MU. Open the original source to assess its implications for the US session.",
+        "url": "https://www.channelnewsasia.com/business/micron-slides-consumer-market-weakness-looming-data-center-regulations-cloud-outlook-6725541",
+        "publisher": "CNA Business",
+        "published_at": "2026-12-18T13:23:36+00:00",
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "semiconductors",
+        "tickers": [
+          "MU"
+        ],
+        "priority_score": 99,
+        "priority": "must-review",
+        "why_flagged": "Matches watchlist: MU. Early Asia read-through. Tagged semiconductors.",
+        "age_hours": 0.4
+      },
+      {
+        "id": "7decfb585018",
+        "title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
+        "summary": "CNA Business published a recent Asia report about semiconductors involving NVDA. Open the original source to assess its implications for the US session.",
+        "url": "https://www.channelnewsasia.com/business/ai-euphoria-anxiety-nvidias-turbulent-2026-in-five-charts-6725566",
+        "publisher": "CNA Business",
+        "published_at": "2026-12-18T11:33:05+00:00",
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "semiconductors",
+        "tickers": [
+          "NVDA"
+        ],
+        "priority_score": 99,
+        "priority": "must-review",
+        "why_flagged": "Matches watchlist: NVDA. Early Asia read-through. Tagged semiconductors.",
+        "age_hours": 2.2
+      },
+      {
+        "id": "fc4885eb5508",
+        "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys",
+        "summary": "Investor's Business Daily published a recent semiconductors report involving MU, NVDA. Open the original source to verify the details and assess their significance.",
+        "url": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-techs-fall.html",
+        "publisher": "Investor's Business Daily",
+        "published_at": "2026-12-18T13:04:25+00:00",
+        "source_type": "company-news",
+        "region": "US",
+        "topic": "semiconductors",
+        "tickers": [
+          "MU",
+          "NVDA"
+        ],
+        "priority_score": 94,
+        "priority": "must-review",
+        "why_flagged": "Matches watchlist: MU, NVDA. Tagged semiconductors. Published within six hours.",
+        "age_hours": 0.7
+      },
+      {
+        "id": "ea26dba71fb2",
+        "title": "Micron's monster quarter came with a nasty surprise for AI investors",
+        "summary": "Yahoo Finance published a recent semiconductors report involving MU. Open the original source to verify the details and assess their significance.",
+        "url": "https://finance.yahoo.com/markets/stocks/article/microns-monster-quarter-came-with-a-nasty-surprise-for-ai-investors-133516135.html",
+        "publisher": "Yahoo Finance",
+        "published_at": "2026-12-18T13:35:16+00:00",
+        "source_type": "company-news",
+        "region": "US",
+        "topic": "semiconductors",
+        "tickers": [
+          "MU"
+        ],
+        "priority_score": 90,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: MU. Tagged semiconductors. Published within six hours.",
+        "age_hours": 0.2
+      },
+      {
+        "id": "d83edb16c2e7",
+        "title": "Micron's Record Quarter Wasn't Enough",
+        "summary": "Motley Fool published a recent semiconductors report involving MU. Open the original source to verify the details and assess their significance.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/microns-record-quarter-wasnt-enough-132149720.html",
+        "publisher": "Motley Fool",
+        "published_at": "2026-12-18T13:21:49+00:00",
+        "source_type": "company-news",
+        "region": "US",
+        "topic": "semiconductors",
+        "tickers": [
+          "MU"
+        ],
+        "priority_score": 90,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: MU. Tagged semiconductors. Published within six hours.",
+        "age_hours": 0.4
+      },
+      {
+        "id": "68ac4a69f1f4",
+        "title": "Prediction: Broadcom Will Become a $5 Trillion Company by 2029. Here’s the Math.",
+        "summary": "Motley Fool published a recent semiconductors report involving AVGO. Open the original source to verify the details and assess their significance.",
+        "url": "https://finance.yahoo.com/technology/ai/articles/prediction-broadcom-become-5-trillion-132002159.html",
+        "publisher": "Motley Fool",
+        "published_at": "2026-12-18T13:20:02+00:00",
+        "source_type": "company-news",
+        "region": "US",
+        "topic": "semiconductors",
+        "tickers": [
+          "AVGO"
+        ],
+        "priority_score": 90,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: AVGO. Tagged semiconductors. Published within six hours.",
+        "age_hours": 0.4
+      },
+      {
+        "id": "02bef94829e1",
+        "title": "Micron's $27 Billion In Deposits Isn't A Stock Floor",
+        "summary": "Trefis published a recent semiconductors report involving MU. Open the original source to verify the details and assess their significance.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/microns-27-billion-deposits-isnt-130811084.html",
+        "publisher": "Trefis",
+        "published_at": "2026-12-18T13:08:11+00:00",
+        "source_type": "company-news",
+        "region": "US",
+        "topic": "semiconductors",
+        "tickers": [
+          "MU"
+        ],
+        "priority_score": 90,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: MU. Tagged semiconductors. Published within six hours.",
+        "age_hours": 0.6
+      },
+      {
+        "id": "82ed8d199631",
+        "title": "US Semiconductor Shares Decline as Micron Revenue Outlook Overshadows First-Quarter Earnings Beat",
+        "summary": "InvestorsHub published a recent semiconductors report involving MU. Open the original source to verify the details and assess their significance.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-semiconductor-shares-decline-micron-125523054.html",
+        "publisher": "InvestorsHub",
+        "published_at": "2026-12-18T12:55:23+00:00",
+        "source_type": "company-news",
+        "region": "US",
+        "topic": "semiconductors",
+        "tickers": [
+          "MU"
+        ],
+        "priority_score": 90,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: MU. Tagged semiconductors. Published within six hours.",
+        "age_hours": 0.9
+      },
+      {
+        "id": "4364aebfc4cc",
+        "title": "Apple (AAPL) Stock Could Be 36% Overvalued Despite A Fresh Chip Deal",
+        "summary": "Simply Wall St. published a recent semiconductors report involving AAPL. Open the original source to verify the details and assess their significance.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-36-121211614.html",
+        "publisher": "Simply Wall St.",
+        "published_at": "2026-12-18T12:12:11+00:00",
+        "source_type": "company-news",
+        "region": "US",
+        "topic": "semiconductors",
+        "tickers": [
+          "AAPL"
+        ],
+        "priority_score": 90,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: AAPL. Tagged semiconductors. Published within six hours.",
+        "age_hours": 1.6
+      },
+      {
+        "id": "492a0430f0e7",
+        "title": "Facebook-owner Meta's legal challenge against UK media regulator fails",
+        "summary": "CNA Business published a recent Asia report about business involving META. Open the original source to assess its implications for the US session.",
+        "url": "https://www.channelnewsasia.com/business/facebook-meta-legal-challenge-fails-6725426",
+        "publisher": "CNA Business",
+        "published_at": "2026-12-18T10:30:00+00:00",
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "business",
+        "tickers": [
+          "META"
+        ],
+        "priority_score": 90,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: META. Early Asia read-through. Published within six hours.",
+        "age_hours": 3.3
+      },
+      {
+        "id": "90b6e1a125fd",
+        "title": "Asian shares gain after Nvidia powers rise in US tech stocks",
+        "summary": "Nikkei Asia published a recent Asia report about semiconductors involving NVDA. Open the original source to assess its implications for the US session.",
+        "url": "https://asia.nikkei.com/business/markets/asian-shares-gain-after-nvidia-powers-rise-in-us-tech-stocks",
+        "publisher": "Nikkei Asia",
+        "published_at": null,
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "semiconductors",
+        "tickers": [
+          "NVDA"
+        ],
+        "priority_score": 85,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: NVDA. Early Asia read-through. Tagged semiconductors.",
+        "age_hours": null
+      },
+      {
+        "id": "c15e13ebec8c",
+        "title": "SanDisk Trades at $97 With an 80% Gross Margin So I Keep Buying Before Memory’s Next Pricing Reset",
+        "summary": "24/7 Wall St. published a recent company report involving SNDK. Open the original source to verify the details and assess their significance.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-trades-97-80-gross-133930678.html",
+        "publisher": "24/7 Wall St.",
+        "published_at": "2026-12-18T13:39:30+00:00",
+        "source_type": "company-news",
+        "region": "US",
+        "topic": "company",
+        "tickers": [
+          "SNDK"
+        ],
+        "priority_score": 81,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: SNDK. Published within six hours.",
+        "age_hours": 0.1
+      },
+      {
+        "id": "cdfc965f26fa",
+        "title": "IAS Expands Meta Threads Measurement to Include Viewability and Invalid Traffic",
+        "summary": "Business Wire published a recent company report involving META. Open the original source to verify the details and assess their significance.",
+        "url": "https://finance.yahoo.com/media-advertising/articles/ias-expands-meta-threads-measurement-133000257.html",
+        "publisher": "Business Wire",
+        "published_at": "2026-12-18T13:30:00+00:00",
+        "source_type": "company-news",
+        "region": "US",
+        "topic": "company",
+        "tickers": [
+          "META"
+        ],
+        "priority_score": 81,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: META. Published within six hours.",
+        "age_hours": 0.3
+      },
+      {
+        "id": "77718e8b6afb",
+        "title": "Amazon Stock: Can AWS Reach $1 Trillion In Time?",
+        "summary": "Trefis published a recent company report involving AMZN. Open the original source to verify the details and assess their significance.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-aws-reach-1-131441715.html",
+        "publisher": "Trefis",
+        "published_at": "2026-12-18T13:14:41+00:00",
+        "source_type": "company-news",
+        "region": "US",
+        "topic": "company",
+        "tickers": [
+          "AMZN"
+        ],
+        "priority_score": 81,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: AMZN. Published within six hours.",
+        "age_hours": 0.5
+      },
+      {
+        "id": "da4937b196e4",
+        "title": "Citi cuts Microsoft target on near-term headwinds, says shares attractive for 2027",
+        "summary": "Investing.com published a recent company report involving MSFT. Open the original source to verify the details and assess their significance.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cuts-microsoft-target-near-131514731.html",
+        "publisher": "Investing.com",
+        "published_at": "2026-12-18T13:15:14+00:00",
+        "source_type": "company-news",
+        "region": "US",
+        "topic": "company",
+        "tickers": [
+          "MSFT"
+        ],
+        "priority_score": 81,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: MSFT. Published within six hours.",
+        "age_hours": 0.5
+      },
+      {
+        "id": "601c93e6756b",
+        "title": "Tesla Halts Cybercab Service After Driverless Taxi Crashes Into Roadside Barrier",
+        "summary": "GuruFocus.com published a recent company report involving TSLA. Open the original source to verify the details and assess their significance.",
+        "url": "https://finance.yahoo.com/technology/ai/articles/tesla-halts-cybercab-driverless-taxi-131925000.html",
+        "publisher": "GuruFocus.com",
+        "published_at": "2026-12-18T13:19:25+00:00",
+        "source_type": "company-news",
+        "region": "US",
+        "topic": "company",
+        "tickers": [
+          "TSLA"
+        ],
+        "priority_score": 81,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: TSLA. Published within six hours.",
+        "age_hours": 0.5
+      },
+      {
+        "id": "c8524591c300",
+        "title": "Microsoft (MSFT) Faces Lawsuit From Four States Over AI Safety",
+        "summary": "Simply Wall St. published a recent company report involving MSFT. Open the original source to verify the details and assess their significance.",
+        "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-faces-lawsuit-four-131104783.html",
+        "publisher": "Simply Wall St.",
+        "published_at": "2026-12-18T13:11:04+00:00",
+        "source_type": "company-news",
+        "region": "US",
+        "topic": "company",
+        "tickers": [
+          "MSFT"
+        ],
+        "priority_score": 81,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: MSFT. Published within six hours.",
+        "age_hours": 0.6
+      },
+      {
+        "id": "6544eca6226a",
+        "title": "Seaport Global Securities Adjusts Tesla Price Target to $483 From $475",
+        "summary": "MT Newswires published a recent company report involving TSLA. Open the original source to verify the details and assess their significance.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/seaport-global-securities-adjusts-tesla-130059965.html",
+        "publisher": "MT Newswires",
+        "published_at": "2026-12-18T13:00:59+00:00",
+        "source_type": "company-news",
+        "region": "US",
+        "topic": "company",
+        "tickers": [
+          "TSLA"
+        ],
+        "priority_score": 81,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: TSLA. Published within six hours.",
+        "age_hours": 0.8
+      },
+      {
+        "id": "2dab444446a6",
+        "title": "US Stocks Drag Amid Micron's Lackluster Forecast; BOJ Hikes Rate",
+        "summary": "US equity futures slide after a strong rally in stocks as Micron's underwhelming sales outlook dampens AI optimism. The Bank of Japan raises its benchmark interest rate to the highest level since 1995 and signals further tightening ahead.",
+        "url": "https://www.youtube.com/watch?v=00zyr0qMcZk",
+        "publisher": "Bloomberg Television",
+        "published_at": "2026-12-18T12:59:03+00:00",
+        "source_type": "video",
+        "region": "Global",
+        "topic": "semiconductors",
+        "tickers": [
+          "MU"
+        ],
+        "priority_score": 81,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: MU. Recent video from a configured market channel. Tagged semiconductors.",
+        "age_hours": 0.8
+      },
+      {
+        "id": "b94b8d545da9",
+        "title": "Market Chatter: Netflix, Amazon and Disney Face Potential EU Streaming Rule Changes Targeting UK Production Loophole",
+        "summary": "MT Newswires published a recent company report involving AMZN. Open the original source to verify the details and assess their significance.",
+        "url": "https://finance.yahoo.com/media-advertising/articles/market-chatter-netflix-amazon-disney-125155941.html",
+        "publisher": "MT Newswires",
+        "published_at": "2026-12-18T12:51:55+00:00",
+        "source_type": "company-news",
+        "region": "US",
+        "topic": "company",
+        "tickers": [
+          "AMZN"
+        ],
+        "priority_score": 81,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: AMZN. Published within six hours.",
+        "age_hours": 0.9
+      },
+      {
+        "id": "6440b29888df",
+        "title": "Meta Loses High Court Challenge Against Ofcom Over Online Safety Act Fees and Penalties",
+        "summary": "InvestorsHub published a recent company report involving META. Open the original source to verify the details and assess their significance.",
+        "url": "https://finance.yahoo.com/media-advertising/articles/meta-loses-high-court-challenge-125122758.html",
+        "publisher": "InvestorsHub",
+        "published_at": "2026-12-18T12:51:22+00:00",
+        "source_type": "company-news",
+        "region": "US",
+        "topic": "company",
+        "tickers": [
+          "META"
+        ],
+        "priority_score": 81,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: META. Published within six hours.",
+        "age_hours": 0.9
+      },
+      {
+        "id": "0fee4ab2998c",
+        "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
+        "summary": "Barrons.com published a recent company report involving TSLA. Open the original source to verify the details and assess their significance.",
+        "url": "https://finance.yahoo.com/m/1ac7f628-c74c-3eb9-afda-23c88476d978/tesla-cybercab-crash-is-a.html",
+        "publisher": "Barrons.com",
+        "published_at": "2026-12-18T12:18:00+00:00",
+        "source_type": "company-news",
+        "region": "US",
+        "topic": "company",
+        "tickers": [
+          "TSLA"
+        ],
+        "priority_score": 81,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: TSLA. Published within six hours.",
+        "age_hours": 1.5
+      },
+      {
+        "id": "9d13c71537e1",
+        "title": "Update: Market Chatter: Meta Platforms Launches AI Limits for Employees to Curb Costs",
+        "summary": "MT Newswires published a recent company report involving META. Open the original source to verify the details and assess their significance.",
+        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-meta-platforms-launches-115753383.html",
+        "publisher": "MT Newswires",
+        "published_at": "2026-12-18T11:57:53+00:00",
+        "source_type": "company-news",
+        "region": "US",
+        "topic": "company",
+        "tickers": [
+          "META"
+        ],
+        "priority_score": 81,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: META. Published within six hours.",
+        "age_hours": 1.8
+      },
+      {
+        "id": "5d5b510b7ba8",
+        "title": "Nvidia Chip Scandal Reveals Deepening Rifts in Trump’s Cabinet",
+        "summary": "US Commerce Secretary Howard Lutnick’s implication of fellow administration officials in congressional testimony over how advanced Nvidia chips ended up in China deepened the rift in President Donald Trump’s cabinet over one of its most consequential policy matters. US equities are poised to give back some of the gains from an extraordinary rally after a.",
+        "url": "https://www.youtube.com/watch?v=cYLLnjjNIrI",
+        "publisher": "Bloomberg Television",
+        "published_at": "2026-12-18T11:49:27+00:00",
+        "source_type": "video",
+        "region": "Global",
+        "topic": "semiconductors",
+        "tickers": [
+          "NVDA"
+        ],
+        "priority_score": 81,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: NVDA. Recent video from a configured market channel. Tagged semiconductors.",
+        "age_hours": 2.0
+      },
+      {
+        "id": "1aa1ced4c692",
+        "title": "BOJ Hikes Rate to Highest Since 1995; Micron Disappoints | Daybreak Europe 12/18/2026",
+        "summary": "Bloomberg Daybreak Europe is your essential morning viewing to stay ahead. Live from Brussels, we set the agenda for your day, catching you up with overnight markets news from the US and Asia.",
+        "url": "https://www.youtube.com/watch?v=u88ELRDQy70",
+        "publisher": "Bloomberg Television",
+        "published_at": "2026-12-18T09:18:56+00:00",
+        "source_type": "video",
+        "region": "Global",
+        "topic": "semiconductors",
+        "tickers": [
+          "MU"
+        ],
+        "priority_score": 81,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: MU. Recent video from a configured market channel. Tagged semiconductors.",
+        "age_hours": 4.5
+      },
+      {
+        "id": "7a9113ba3663",
+        "title": "AI-powering data centres deepen water stress in Asia-Pacific, says former Mongolian PM",
+        "summary": "Across the region, residents in countries like India, Malaysia and Japan have raised concerns about their impact on water, wildlife and other local issues.",
+        "url": "https://www.channelnewsasia.com/asia/asia-data-centres-ai-water-concerns-shortage-6725676",
+        "publisher": "CNA Asia",
+        "published_at": "2026-12-18T13:07:32+00:00",
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "asia-markets",
+        "tickers": [],
+        "priority_score": 78,
+        "priority": "scan",
+        "why_flagged": "Early Asia read-through. Published within six hours.",
+        "age_hours": 0.7
+      },
+      {
+        "id": "ad2c38f1af08",
+        "title": "China reports first Mers cases since 2015, with one death",
+        "summary": "“To date, there have been no additional cases, and no abnormalities have been found during health monitoring of any close contacts,” read a statement issued by Urumqi’s disease prevention centre on Friday (Dec 18).",
+        "url": "https://www.channelnewsasia.com/east-asia/china-mers-cases-fatality-xinjiang-6725646",
+        "publisher": "CNA Asia",
+        "published_at": "2026-12-18T12:30:08+00:00",
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "asia-markets",
+        "tickers": [],
+        "priority_score": 78,
+        "priority": "scan",
+        "why_flagged": "Early Asia read-through. Published within six hours.",
+        "age_hours": 1.3
+      },
+      {
+        "id": "f6e3c9f144f7",
+        "title": "Sara Duterte's ouster removes frontrunner from Philippine 2028 presidential race, but family remains a force",
+        "summary": "Political veterans say the family still remains a formidable force that could return to power unless their opponents unite behind a single candidate.",
+        "url": "https://www.channelnewsasia.com/asia/duterte-sara-family-political-force-philippines-6725581",
+        "publisher": "CNA Asia",
+        "published_at": "2026-12-18T11:44:51+00:00",
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "asia-markets",
+        "tickers": [],
+        "priority_score": 78,
+        "priority": "scan",
+        "why_flagged": "Early Asia read-through. Published within six hours.",
+        "age_hours": 2.0
+      },
+      {
+        "id": "e5ed9d87074c",
+        "title": "Bitcoin likely to remain subdued next year after a painful 2026",
+        "summary": "CNA Business published a recent Asia report about business. Open the original source to assess its implications for the US session.",
+        "url": "https://www.channelnewsasia.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-6725506",
+        "publisher": "CNA Business",
+        "published_at": "2026-12-18T11:01:43+00:00",
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "business",
+        "tickers": [],
+        "priority_score": 78,
+        "priority": "scan",
+        "why_flagged": "Early Asia read-through. Published within six hours.",
+        "age_hours": 2.8
+      },
+      {
+        "id": "62f5c5cd3e28",
+        "title": "Canada to commit US$250 billion in India investments under trade deal, minister says",
+        "summary": "The trade deal is expected to create jobs, support manufacturing and boost bilateral trade to US$50 billion by 2030.",
+        "url": "https://www.channelnewsasia.com/asia/canada-india-trade-investments-piyush-goyal-6725421",
+        "publisher": "CNA Asia",
+        "published_at": "2026-12-18T10:44:45+00:00",
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "asia-markets",
+        "tickers": [],
+        "priority_score": 78,
+        "priority": "scan",
+        "why_flagged": "Early Asia read-through. Published within six hours.",
+        "age_hours": 3.0
+      },
+      {
+        "id": "be7be1e544de",
+        "title": "AI boom fuels stronger Dutch economic growth, central bank says",
+        "summary": "CNA Business published a recent Asia report about business. Open the original source to assess its implications for the US session.",
+        "url": "https://www.channelnewsasia.com/business/ai-boom-fuels-stronger-dutch-economic-growth-central-bank-says-6725436",
+        "publisher": "CNA Business",
+        "published_at": "2026-12-18T10:35:10+00:00",
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "business",
+        "tickers": [],
+        "priority_score": 78,
+        "priority": "scan",
+        "why_flagged": "Early Asia read-through. Published within six hours.",
+        "age_hours": 3.2
+      },
+      {
+        "id": "ab1004d15aa9",
+        "title": "Can Hainan's Free Trade Port deliver lasting economic growth?",
+        "summary": "A year after new customs rules took effect, Hainan is seeing stronger trade activity, but broader economic challenges remain.",
+        "url": "https://www.channelnewsasia.com/east-asia/hainan-island-china-free-trade-port-chocolate-cocoa-beans-6725371",
+        "publisher": "CNA Asia",
+        "published_at": "2026-12-18T10:24:38+00:00",
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "asia-markets",
+        "tickers": [],
+        "priority_score": 78,
+        "priority": "scan",
+        "why_flagged": "Early Asia read-through. Published within six hours.",
+        "age_hours": 3.4
+      },
+      {
+        "id": "af799ae5aa27",
+        "title": "Exclusive-Kazakhstan's Lavrentyev Group considered Raiffeisen Russia buy, document shows",
+        "summary": "CNA Business published a recent Asia report about business. Open the original source to assess its implications for the US session.",
+        "url": "https://www.channelnewsasia.com/business/exclusive-kazakhstans-lavrentyev-group-considered-raiffeisen-russia-buy-document-shows-6725386",
+        "publisher": "CNA Business",
+        "published_at": "2026-12-18T10:18:24+00:00",
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "business",
+        "tickers": [],
+        "priority_score": 78,
+        "priority": "scan",
+        "why_flagged": "Early Asia read-through. Published within six hours.",
+        "age_hours": 3.5
+      },
+      {
+        "id": "4333bbdaa0fe",
+        "title": "Most major central banks hiked in unison this year, but 2027 looks different",
+        "summary": "Some early movers could stay on hold into 2027, while their more cautious peers or those with bigger inflation problems should continue to tighten.",
+        "url": "https://www.channelnewsasia.com/business/most-major-central-banks-hiked-in-unison-year-2027-looks-different-6725401",
+        "publisher": "CNA Business",
+        "published_at": "2026-12-18T10:18:00+00:00",
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "business",
+        "tickers": [],
+        "priority_score": 78,
+        "priority": "scan",
+        "why_flagged": "Early Asia read-through. Published within six hours.",
+        "age_hours": 3.5
+      },
+      {
+        "id": "d1a4ca20cccb",
+        "title": "At least 35 Thais recruited in Russia's war with Ukraine, foreign minister says",
+        "summary": "Bangkok has sought Moscow's assistance in establishing the whereabouts of the individuals, Thai Foreign Minister Sihasak Phuangketkeow said on Friday (Dec 18).",
+        "url": "https://www.channelnewsasia.com/asia/thailand-thais-russia-ukraine-war-recruits-6725356",
+        "publisher": "CNA Asia",
+        "published_at": "2026-12-18T09:59:39+00:00",
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "asia-markets",
+        "tickers": [],
+        "priority_score": 78,
+        "priority": "scan",
+        "why_flagged": "Early Asia read-through. Published within six hours.",
+        "age_hours": 3.8
+      },
+      {
+        "id": "603e1c0fd5c5",
+        "title": "India weighs $3.6 billion plan to get airlines to buy locally made smaller jets",
+        "summary": "The initiative is seeking to reduce dependence on foreign plane makers such as Airbus and Boeing, two government officials said.",
+        "url": "https://www.channelnewsasia.com/asia/india-aviation-plan-local-smaller-jets-foreign-planes-6725326",
+        "publisher": "CNA Asia",
+        "published_at": "2026-12-18T09:47:52+00:00",
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "asia-markets",
+        "tickers": [],
+        "priority_score": 78,
+        "priority": "scan",
+        "why_flagged": "Early Asia read-through. Published within six hours.",
+        "age_hours": 4.0
+      },
+      {
+        "id": "bc1b975a1897",
+        "title": "Japan unveils data centre action plan, activists stress follow-through",
+        "summary": "CNA Business published a recent Asia report about business. Open the original source to assess its implications for the US session.",
+        "url": "https://www.channelnewsasia.com/business/japan-unveils-data-centre-action-plan-activists-stress-follow-through-6725316",
+        "publisher": "CNA Business",
+        "published_at": "2026-12-18T09:37:39+00:00",
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "business",
+        "tickers": [],
+        "priority_score": 78,
+        "priority": "scan",
+        "why_flagged": "Early Asia read-through. Published within six hours.",
+        "age_hours": 4.2
+      },
+      {
+        "id": "f28e4bf1d7bf",
+        "title": "Instarem to shut down consumer business, including Amaze travel card services",
+        "summary": "The announcement comes weeks after Instarem suspended its services following a cybersecurity incident.",
+        "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-consumer-business-shut-down-6725231",
+        "publisher": "CNA Business",
+        "published_at": "2026-12-18T09:19:00+00:00",
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "business",
+        "tickers": [],
+        "priority_score": 78,
+        "priority": "scan",
+        "why_flagged": "Early Asia read-through. Published within six hours.",
+        "age_hours": 4.5
+      },
+      {
+        "id": "a3bf5755dec9",
+        "title": "Crypto ETFs could struggle for inflows in 2027 as encryption risks loom, Citi says",
+        "summary": "CNA Business published a recent Asia report about business. Open the original source to assess its implications for the US session.",
+        "url": "https://www.channelnewsasia.com/business/crypto-etfs-could-struggle-inflows-in-2027-encryption-risks-loom-citi-says-6725271",
+        "publisher": "CNA Business",
+        "published_at": "2026-12-18T09:06:44+00:00",
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "business",
+        "tickers": [],
+        "priority_score": 78,
+        "priority": "scan",
+        "why_flagged": "Early Asia read-through. Published within six hours.",
+        "age_hours": 4.7
+      },
+      {
+        "id": "8169780515d1",
+        "title": "BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027",
+        "summary": "Nikkei Asia published a recent Asia report about policy. Open the original source to assess its implications for the US session.",
+        "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-chief-ueda-puts-wage-talks-consumption-tax-cut-in-focus-for-2027",
+        "publisher": "Nikkei Asia",
+        "published_at": null,
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "policy",
+        "tickers": [],
+        "priority_score": 73,
+        "priority": "scan",
+        "why_flagged": "Early Asia read-through. Tagged policy.",
+        "age_hours": null
+      },
+      {
+        "id": "52d63d761cbc",
+        "title": "Power On: End of the Road for Apple’s Vision Pro?",
+        "summary": "Apple is scaling back sales of its Vision Pro less than three years after its debut. On this episode of the Power On podcast, Mark Gurman and Chris Welch discuss the uncertain future of the headset and design flaws that may have led to dwindling consumer interest.",
+        "url": "https://www.youtube.com/shorts/R0nt70n8I8U",
+        "publisher": "Bloomberg Television",
+        "published_at": "2026-12-18T08:30:02+00:00",
+        "source_type": "video",
+        "region": "Global",
+        "topic": "markets",
+        "tickers": [
+          "AAPL"
+        ],
+        "priority_score": 72,
+        "priority": "scan",
+        "why_flagged": "Matches watchlist: AAPL. Recent video from a configured market channel. Published within six hours.",
+        "age_hours": 5.3
+      },
+      {
+        "id": "658312924fa3",
+        "title": "UMNO says it remains in Anwar's unity government amid talk of withdrawal",
+        "summary": "UMNO’s affirmation of support comes a day after Malaysian Prime Minister Anwar Ibrahim said a recent attempt to topple his unity government had failed.",
+        "url": "https://www.channelnewsasia.com/asia/malaysia-umno-unity-government-madani-anwar-brahim-6725101",
+        "publisher": "CNA Asia",
+        "published_at": "2026-12-18T07:21:00+00:00",
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "asia-markets",
+        "tickers": [],
+        "priority_score": 72,
+        "priority": "scan",
+        "why_flagged": "Early Asia read-through. Published within 24 hours.",
+        "age_hours": 6.4
+      },
+      {
+        "id": "b6cf5612df86",
+        "title": "India coal mine blast kills 42, few hopes left for trapped workers",
+        "summary": "The final stretch of the passage into the mine is proving challenging for rescuers to cross because of lethal gases such as carbon monoxide and methane, as well as the risk of further explosions and fires, authorities said.",
+        "url": "https://www.channelnewsasia.com/asia/india-coal-mine-blast-death-toll-rises-42-hopes-fade-trapped-workers-6724976",
+        "publisher": "CNA Asia",
+        "published_at": "2026-12-18T06:30:00+00:00",
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "asia-markets",
+        "tickers": [],
+        "priority_score": 72,
+        "priority": "scan",
+        "why_flagged": "Early Asia read-through. Published within 24 hours.",
+        "age_hours": 7.3
+      },
+      {
+        "id": "97d04f4764e5",
+        "title": "The twin trials dragging down a Filipino political dynasty",
+        "summary": "Sara Duterte’s removal brings a new phase of political uncertainty to a country that is already struggling with a slowing economy, a corruption scandal involving public funds and hostility with Beijing in the South China Sea.",
+        "url": "https://www.channelnewsasia.com/asia/philippines-rodrigo-sara-duterte-impeachment-icc-trial-6725086",
+        "publisher": "CNA Asia",
+        "published_at": "2026-12-18T06:30:00+00:00",
+        "source_type": "international",
+        "region": "Asia",
+        "topic": "asia-markets",
+        "tickers": [],
+        "priority_score": 72,
+        "priority": "scan",
+        "why_flagged": "Early Asia read-through. Published within 24 hours.",
+        "age_hours": 7.3
+      },
+      {
+        "id": "e1f8a5f46767",
+        "title": "Israel’s New FM Visits UAE, Eisenkot to Meet Trump in Florida, BOJ Hikes to 31-Year High",
+        "summary": "Israel’s new foreign minister makes a high-profile visit to the UAE as Abu Dhabi and Jerusalem look to deepen cooperation under Gadi Eisenkot’s new government. Eisenkot is also preparing to meet Donald Trump in Florida on Tuesday.",
+        "url": "https://www.youtube.com/watch?v=RbG5q1vLPlU",
+        "publisher": "Bloomberg Television",
+        "published_at": "2026-12-18T07:48:25+00:00",
+        "source_type": "video",
+        "region": "Global",
+        "topic": "policy",
+        "tickers": [],
+        "priority_score": 69,
+        "priority": "background",
+        "why_flagged": "Recent video from a configured market channel. Tagged policy. Published within six hours.",
+        "age_hours": 6.0
+      },
+      {
+        "id": "2acc6dbeb6bb",
+        "title": "Mayor Zohran Mamdani is celebrating a win over Amazon.",
+        "summary": "Mayor Zohran Mamdani is celebrating a win over Amazon. Amazon said it would \"almost surely\" move deliveries outside the five boroughs, warning of about 5,000 lost jobs and fees of up to $5 per order.",
+        "url": "https://www.youtube.com/shorts/KfCfBW5h01g",
+        "publisher": "Yahoo Finance",
+        "published_at": "2026-12-17T23:06:40+00:00",
+        "source_type": "video",
+        "region": "US",
+        "topic": "markets",
+        "tickers": [
+          "AMZN"
+        ],
+        "priority_score": 66,
+        "priority": "background",
+        "why_flagged": "Matches watchlist: AMZN. Recent video from a configured market channel. Published within 24 hours.",
+        "age_hours": 14.7
+      },
+      {
+        "id": "09e58f84bf99",
+        "title": "Wall Street Just Found a Way to Pay for AI | Deirdre Bosa Live",
+        "summary": "Nvidia jumped more than 11% as CoreWeave and Oracle surged. Deirdre Bosa argues demand never broke.",
+        "url": "https://www.youtube.com/watch?v=hRbYC7zDbgw",
+        "publisher": "Yahoo Finance",
+        "published_at": "2026-12-17T22:10:07+00:00",
+        "source_type": "video",
+        "region": "US",
+        "topic": "markets",
+        "tickers": [
+          "NVDA"
+        ],
+        "priority_score": 66,
+        "priority": "background",
+        "why_flagged": "Matches watchlist: NVDA. Recent video from a configured market channel. Published within 24 hours.",
+        "age_hours": 15.6
+      },
+      {
+        "id": "3178da3ef9a0",
+        "title": "Apollo's Reed Rayman: There isn't enough money for AI",
+        "summary": "Reed Rayman, Partner at Apollo Global Management, head of its digital infrastructure and AI investing, and Chairman of Yahoo, joins Brian Sozzi, Executive Editor at Yahoo Finance. He explains why AI faces a $1.8 trillion financing gap over 2027 and 2028, how Apollo structured its $44 billion SpaceX and $36 billion Broadcom-Anthropic deals, why Yahoo's.",
+        "url": "https://www.youtube.com/watch?v=gr8j6JNR5DM",
+        "publisher": "Yahoo Finance",
+        "published_at": "2026-12-17T21:00:00+00:00",
+        "source_type": "video",
+        "region": "US",
+        "topic": "markets",
+        "tickers": [
+          "AVGO"
+        ],
+        "priority_score": 66,
+        "priority": "background",
+        "why_flagged": "Matches watchlist: AVGO. Recent video from a configured market channel. Published within 24 hours.",
+        "age_hours": 16.8
+      },
+      {
+        "id": "f48a7209e95a",
+        "title": "Why Amazon Is Threatening NYC Residents It Will Increase Delivery Costs",
+        "summary": "The New York City Council votes today on a bill that would regulate Amazon’s network of third-party contractors and change how the company does its delivery business in the city. The company has been publicly fighting against the bill with alerts on its website and app, and stickers on packages going out to NYC customers, warning that it would raise prices.",
+        "url": "https://www.youtube.com/watch?v=uz6G6hncV0I",
+        "publisher": "CNBC",
+        "published_at": "2026-12-17T12:00:18+00:00",
+        "source_type": "video",
+        "region": "Global",
+        "topic": "markets",
+        "tickers": [
+          "AMZN"
+        ],
+        "priority_score": 61,
+        "priority": "background",
+        "why_flagged": "Matches watchlist: AMZN. Recent video from a configured market channel.",
+        "age_hours": 25.8
+      },
+      {
+        "id": "f5da8d7e9f8c",
+        "title": "Dan Ives Sees Tech Stocks ‘Way Disconnected From Fundamentals’",
+        "summary": "Dan Ives, partner and senior managing director at Yorkville Ives & Co., explains the three things equity investors want clarity on in tech and AI heading into 2027. Ives says the market is currently mispricing hyperscalers and will be closely watching their capex guidance to start the year.",
+        "url": "https://www.youtube.com/watch?v=Kna_MjaNXVQ",
+        "publisher": "Bloomberg Television",
+        "published_at": "2026-12-18T12:55:39+00:00",
+        "source_type": "video",
+        "region": "Global",
+        "topic": "markets",
+        "tickers": [],
+        "priority_score": 60,
+        "priority": "background",
+        "why_flagged": "Recent video from a configured market channel. Published within six hours.",
+        "age_hours": 0.9
+      }
+    ],
+    "must_review_count": 3,
+    "scan_count": 41,
+    "estimated_review_minutes": 6,
+    "themes": [
+      {
+        "id": "semiconductors",
+        "label": "Semiconductors",
+        "count": 13,
+        "tickers": [
+          "AAPL",
+          "AVGO",
+          "MU",
+          "NVDA"
+        ]
+      },
+      {
+        "id": "company",
+        "label": "Company",
+        "count": 11,
+        "tickers": [
+          "AMZN",
+          "META",
+          "MSFT",
+          "SNDK",
+          "TSLA"
+        ]
+      },
+      {
+        "id": "asia-markets",
+        "label": "Asia Markets",
+        "count": 10,
+        "tickers": []
+      },
+      {
+        "id": "business",
+        "label": "Business",
+        "count": 8,
+        "tickers": [
+          "META"
+        ]
+      },
+      {
+        "id": "markets",
+        "label": "Markets",
+        "count": 6,
+        "tickers": [
+          "AAPL",
+          "AMZN",
+          "AVGO",
+          "NVDA"
+        ]
+      },
+      {
+        "id": "policy",
+        "label": "Policy",
+        "count": 2,
+        "tickers": []
+      }
+    ],
+    "coverage": {
+      "total_items": 50,
+      "international_items": 22,
+      "video_items": 10,
+      "filing_items": 0,
+      "publisher_count": 17,
+      "publishers": [
+        "24/7 Wall St.",
+        "Barrons.com",
+        "Bloomberg Television",
+        "Business Wire",
+        "CNA Asia",
+        "CNA Business",
+        "CNBC",
+        "GuruFocus.com",
+        "Investing.com",
+        "Investor's Business Daily",
+        "InvestorsHub",
+        "MT Newswires",
+        "Motley Fool",
+        "Nikkei Asia",
+        "Simply Wall St.",
+        "Trefis",
+        "Yahoo Finance"
+      ],
+      "regions": [
+        "Asia",
+        "Global",
+        "US"
+      ],
+      "healthy_feeds": 6,
+      "total_feeds": 6
+    },
+    "feed_health": [
+      {
+        "name": "Nikkei Asia",
+        "url": "https://asia.nikkei.com/rss/feed/nar",
+        "source_type": "international",
+        "region": "Asia",
+        "status": "healthy",
+        "item_count": 10,
+        "latest_published_at": null,
+        "error": null
+      },
+      {
+        "name": "CNA Asia",
+        "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511",
+        "source_type": "international",
+        "region": "Asia",
+        "status": "healthy",
+        "item_count": 10,
+        "latest_published_at": "2026-12-18T13:07:32+00:00",
+        "error": null
+      },
+      {
+        "name": "CNA Business",
+        "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
+        "source_type": "international",
+        "region": "Asia",
+        "status": "healthy",
+        "item_count": 10,
+        "latest_published_at": "2026-12-18T13:23:36+00:00",
+        "error": null
+      },
+      {
+        "name": "CNBC Television on YouTube",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvJJ_dzjViJCoLf5uKUTwoA",
+        "source_type": "video",
+        "region": "Global",
+        "status": "healthy",
+        "item_count": 8,
+        "latest_published_at": "2026-12-17T12:00:18+00:00",
+        "error": null
+      },
+      {
+        "name": "Bloomberg Television on YouTube",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg",
+        "source_type": "video",
+        "region": "Global",
+        "status": "healthy",
+        "item_count": 8,
+        "latest_published_at": "2026-12-18T12:59:03+00:00",
+        "error": null
+      },
+      {
+        "name": "Yahoo Finance on YouTube",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCEAZeUIeJs0IjQiqTCdVSIg",
+        "source_type": "video",
+        "region": "US",
+        "status": "healthy",
+        "item_count": 8,
+        "latest_published_at": "2026-12-18T00:30:22+00:00",
+        "error": null
+      }
+    ]
+  },
+  "global_markets": [
+    {
+      "symbol": "^N225",
+      "label": "Nikkei 225",
+      "region": "Japan",
+      "category": "index",
+      "price": 60482.3516,
+      "change_pct": 1.1987,
+      "return_5d_pct": 5.0686,
+      "as_of": "2026-12-18T00:00:00+09:00",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/^N225",
+      "status": "available"
+    },
+    {
+      "symbol": "^HSI",
+      "label": "Hang Seng",
+      "region": "Hong Kong",
+      "category": "index",
+      "price": 22006.6406,
+      "change_pct": 0.6125,
+      "return_5d_pct": -0.9932,
+      "as_of": "2026-12-18T00:00:00+08:00",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/^HSI",
+      "status": "available"
+    },
+    {
+      "symbol": "000001.SS",
+      "label": "Shanghai Composite",
+      "region": "China",
+      "category": "index",
+      "price": 3619.74,
+      "change_pct": 0.1023,
+      "return_5d_pct": -0.2579,
+      "as_of": "2026-12-18T00:00:00+08:00",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/000001.SS",
+      "status": "available"
+    },
+    {
+      "symbol": "^KS11",
+      "label": "KOSPI",
+      "region": "South Korea",
+      "category": "index",
+      "price": 5150.48,
+      "change_pct": -0.0617,
+      "return_5d_pct": 1.7013,
+      "as_of": "2026-12-18T00:00:00+09:00",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/^KS11",
+      "status": "available"
+    },
+    {
+      "symbol": "^TWII",
+      "label": "Taiwan Weighted",
+      "region": "Taiwan",
+      "category": "index",
+      "price": 38437.3789,
+      "change_pct": 0.4446,
+      "return_5d_pct": 4.4086,
+      "as_of": "2026-12-18T00:00:00+08:00",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/^TWII",
+      "status": "available"
+    },
+    {
+      "symbol": "^AXJO",
+      "label": "ASX 200",
+      "region": "Australia",
+      "category": "index",
+      "price": 8788.2998,
+      "change_pct": 0.7324,
+      "return_5d_pct": -0.9747,
+      "as_of": "2026-12-18T00:00:00+11:00",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/^AXJO",
+      "status": "available"
+    },
+    {
+      "symbol": "^STOXX50E",
+      "label": "Euro Stoxx 50",
+      "region": "Europe",
+      "category": "index",
+      "price": 6075.4302,
+      "change_pct": 0.3991,
+      "return_5d_pct": 0.0,
+      "as_of": "2026-12-18T00:00:00+01:00",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/^STOXX50E",
+      "status": "available"
+    },
+    {
+      "symbol": "CL=F",
+      "label": "WTI Crude",
+      "region": "Global",
+      "category": "commodity",
+      "price": 80.73,
+      "change_pct": -0.9569,
+      "return_5d_pct": 4.5725,
+      "as_of": "2026-12-18T00:00:00-05:00",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CL=F",
+      "status": "available"
+    },
+    {
+      "symbol": "DX-Y.NYB",
+      "label": "US Dollar Index",
+      "region": "Global",
+      "category": "currency",
+      "price": 106.219,
+      "change_pct": 0.1594,
+      "return_5d_pct": 0.672,
+      "as_of": "2026-12-18T00:00:00-05:00",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
+      "status": "available"
+    },
+    {
+      "symbol": "^VIX",
+      "label": "VIX",
+      "region": "US",
+      "category": "volatility",
+      "price": 20.77,
+      "change_pct": 1.9136,
+      "return_5d_pct": -10.6667,
+      "as_of": "2026-12-18T00:00:00-06:00",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/^VIX",
+      "status": "available"
+    }
+  ],
+  "portfolio": [
+    {
+      "ticker": "MU",
+      "name": "MU",
+      "currency": "USD",
+      "price": 859.81,
+      "previous_close": 801.79,
+      "change_pct": 7.2363,
+      "return_5d_pct": 21.1392,
+      "return_20d_pct": 21.9122,
+      "ema20": 745.4495,
+      "ema50": 792.1192,
+      "rsi14": 60.2535,
+      "atr_pct": 7.275,
+      "volume_ratio": 1.2297,
+      "volatility20_pct": 123.7051,
+      "market_cap": 975827868889.6943,
+      "next_earnings": "2027-03-24",
+      "earnings_days": 96,
+      "chart": [
+        {
+          "date": "2026-09-24",
+          "close": 1080.36
+        },
+        {
+          "date": "2026-09-25",
+          "close": 1082.1097
+        },
+        {
+          "date": "2026-09-28",
+          "close": 1053.8141
+        },
+        {
+          "date": "2026-09-29",
+          "close": 1064.9124
+        },
+        {
+          "date": "2026-09-30",
+          "close": 1064.9424
+        },
+        {
+          "date": "2026-10-01",
+          "close": 1097.2173
+        },
+        {
+          "date": "2026-10-02",
+          "close": 1074.7208
+        },
+        {
+          "date": "2026-10-05",
+          "close": 1063.7925
+        },
+        {
+          "date": "2026-10-06",
+          "close": 1045.3955
+        },
+        {
+          "date": "2026-10-07",
+          "close": 1087.8289
+        },
+        {
+          "date": "2026-10-08",
+          "close": 1035.677
+        },
+        {
+          "date": "2026-10-09",
+          "close": 1028.8381
+        },
+        {
+          "date": "2026-10-12",
+          "close": 988.8843
+        },
+        {
+          "date": "2026-10-13",
+          "close": 953.04
+        },
+        {
+          "date": "2026-10-14",
+          "close": 914.13
+        },
+        {
+          "date": "2026-10-15",
+          "close": 931.24
+        },
+        {
+          "date": "2026-10-16",
+          "close": 878.84
+        },
+        {
+          "date": "2026-10-19",
+          "close": 904.9
+        },
+        {
+          "date": "2026-10-20",
+          "close": 896.07
+        },
+        {
+          "date": "2026-10-21",
+          "close": 913.67
+        },
+        {
+          "date": "2026-10-22",
+          "close": 856.49
+        },
+        {
+          "date": "2026-10-23",
+          "close": 877.55
+        },
+        {
+          "date": "2026-10-26",
+          "close": 903.7
+        },
+        {
+          "date": "2026-10-27",
+          "close": 928.76
+        },
+        {
+          "date": "2026-10-28",
+          "close": 983.23
+        },
+        {
+          "date": "2026-10-29",
+          "close": 934.27
+        },
+        {
+          "date": "2026-10-30",
+          "close": 884.74
+        },
+        {
+          "date": "2026-11-02",
+          "close": 833.59
+        },
+        {
+          "date": "2026-11-03",
+          "close": 855.1
+        },
+        {
+          "date": "2026-11-04",
+          "close": 795.23
+        },
+        {
+          "date": "2026-11-05",
+          "close": 656.39
+        },
+        {
+          "date": "2026-11-06",
+          "close": 690.0
+        },
+        {
+          "date": "2026-11-09",
+          "close": 733.15
+        },
+        {
+          "date": "2026-11-10",
+          "close": 725.11
+        },
+        {
+          "date": "2026-11-11",
+          "close": 811.3
+        },
+        {
+          "date": "2026-11-12",
+          "close": 798.44
+        },
+        {
+          "date": "2026-11-13",
+          "close": 778.31
+        },
+        {
+          "date": "2026-11-16",
+          "close": 719.02
+        },
+        {
+          "date": "2026-11-17",
+          "close": 712.42
+        },
+        {
+          "date": "2026-11-18",
+          "close": 705.27
+        },
+        {
+          "date": "2026-11-19",
+          "close": 690.44
+        },
+        {
+          "date": "2026-11-20",
+          "close": 594.51
+        },
+        {
+          "date": "2026-11-23",
+          "close": 707.7
+        },
+        {
+          "date": "2026-11-24",
+          "close": 629.79
+        },
+        {
+          "date": "2026-11-25",
+          "close": 601.25
+        },
+        {
+          "date": "2026-11-27",
+          "close": 646.95
+        },
+        {
+          "date": "2026-11-30",
+          "close": 690.46
+        },
+        {
+          "date": "2026-12-01",
+          "close": 731.58
+        },
+        {
+          "date": "2026-12-02",
+          "close": 719.51
+        },
+        {
+          "date": "2026-12-03",
+          "close": 761.1
+        },
+        {
+          "date": "2026-12-04",
+          "close": 727.08
+        },
+        {
+          "date": "2026-12-07",
+          "close": 678.12
+        },
+        {
+          "date": "2026-12-08",
+          "close": 665.15
+        },
+        {
+          "date": "2026-12-09",
+          "close": 739.08
+        },
+        {
+          "date": "2026-12-10",
+          "close": 709.77
+        },
+        {
+          "date": "2026-12-11",
+          "close": 756.75
+        },
+        {
+          "date": "2026-12-14",
+          "close": 739.65
+        },
+        {
+          "date": "2026-12-15",
+          "close": 743.26
+        },
+        {
+          "date": "2026-12-16",
+          "close": 801.79
+        },
+        {
+          "date": "2026-12-17",
+          "close": 859.81
+        }
+      ],
+      "news": [
+        {
+          "title": "SanDisk Trades at $97 With an 80% Gross Margin So I Keep Buying Before Memory’s Next Pricing Reset",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-trades-97-80-gross-133930678.html",
+          "publisher": "24/7 Wall St.",
+          "published_at": "2026-12-18T13:39:30+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Micron's monster quarter came with a nasty surprise for AI investors",
+          "url": "https://finance.yahoo.com/markets/stocks/article/microns-monster-quarter-came-with-a-nasty-surprise-for-ai-investors-133516135.html",
+          "publisher": "Yahoo Finance",
+          "published_at": "2026-12-18T13:35:16+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Why Is Intel Stock Falling Today?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-intel-stock-falling-today-132942707.html",
+          "publisher": "InvestorsHub",
+          "published_at": "2026-12-18T13:29:42+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Why Is SK hynix Stock Falling Today?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-sk-hynix-stock-falling-132741729.html",
+          "publisher": "InvestorsHub",
+          "published_at": "2026-12-18T13:27:41+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Why Is Advanced Micro Devices Stock Falling Today?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-advanced-micro-devices-stock-132640681.html",
+          "publisher": "InvestorsHub",
+          "published_at": "2026-12-18T13:26:40+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        }
+      ],
+      "filings": [],
+      "errors": [
+        "SEC filings unavailable: HTTPError"
+      ],
+      "signal_score": 93,
+      "stance": "Constructive",
+      "risk_level": "high",
+      "rationale": [
+        "Price is above its 20-day trend.",
+        "Price remains above its 50-day trend.",
+        "Twenty-session momentum is positive at 21.9%.",
+        "RSI is in a constructive, non-extreme range."
+      ],
+      "catalysts": [
+        {
+          "type": "earnings",
+          "date": "2027-03-24",
+          "label": "Earnings in 96 days"
+        }
+      ]
+    },
+    {
+      "ticker": "META",
+      "name": "META",
+      "currency": "USD",
+      "price": 703.8,
+      "previous_close": 677.91,
+      "change_pct": 3.8191,
+      "return_5d_pct": 8.4698,
+      "return_20d_pct": 14.2701,
+      "ema20": 651.7079,
+      "ema50": 646.734,
+      "rsi14": 63.48,
+      "atr_pct": 3.7767,
+      "volume_ratio": 1.0825,
+      "volatility20_pct": 51.5289,
+      "market_cap": 1799082562657.2832,
+      "next_earnings": "2027-01-27",
+      "earnings_days": 40,
+      "chart": [
+        {
+          "date": "2026-09-24",
+          "close": 776.9961
+        },
+        {
+          "date": "2026-09-25",
+          "close": 751.0858
+        },
+        {
+          "date": "2026-09-28",
+          "close": 715.0734
+        },
+        {
+          "date": "2026-09-29",
+          "close": 738.2256
+        },
+        {
+          "date": "2026-09-30",
+          "close": 724.6261
+        },
+        {
+          "date": "2026-10-01",
+          "close": 725.3755
+        },
+        {
+          "date": "2026-10-02",
+          "close": 727.5239
+        },
+        {
+          "date": "2026-10-05",
+          "close": 741.3333
+        },
+        {
+          "date": "2026-10-06",
+          "close": 738.3156
+        },
+        {
+          "date": "2026-10-07",
+          "close": 720.759
+        },
+        {
+          "date": "2026-10-08",
+          "close": 720.3394
+        },
+        {
+          "date": "2026-10-09",
+          "close": 718.121
+        },
+        {
+          "date": "2026-10-12",
+          "close": 742.3925
+        },
+        {
+          "date": "2026-10-13",
+          "close": 761.9176
+        },
+        {
+          "date": "2026-10-14",
+          "close": 736.9766
+        },
+        {
+          "date": "2026-10-15",
+          "close": 736.1572
+        },
+        {
+          "date": "2026-10-16",
+          "close": 708.7882
+        },
+        {
+          "date": "2026-10-19",
+          "close": 704.9012
+        },
+        {
+          "date": "2026-10-20",
+          "close": 693.7197
+        },
+        {
+          "date": "2026-10-21",
+          "close": 696.9872
+        },
+        {
+          "date": "2026-10-22",
+          "close": 648.3544
+        },
+        {
+          "date": "2026-10-23",
+          "close": 642.1292
+        },
+        {
+          "date": "2026-10-26",
+          "close": 630.0784
+        },
+        {
+          "date": "2026-10-27",
+          "close": 619.7163
+        },
+        {
+          "date": "2026-10-28",
+          "close": 612.0222
+        },
+        {
+          "date": "2026-10-29",
+          "close": 624.043
+        },
+        {
+          "date": "2026-10-30",
+          "close": 614.5203
+        },
+        {
+          "date": "2026-11-02",
+          "close": 606.2665
+        },
+        {
+          "date": "2026-11-03",
+          "close": 620.5557
+        },
+        {
+          "date": "2026-11-04",
+          "close": 629.5188
+        },
+        {
+          "date": "2026-11-05",
+          "close": 604.6179
+        },
+        {
+          "date": "2026-11-06",
+          "close": 609.684
+        },
+        {
+          "date": "2026-11-09",
+          "close": 640.8801
+        },
+        {
+          "date": "2026-11-10",
+          "close": 640.9001
+        },
+        {
+          "date": "2026-11-11",
+          "close": 628.2897
+        },
+        {
+          "date": "2026-11-12",
+          "close": 623.1337
+        },
+        {
+          "date": "2026-11-13",
+          "close": 641.1998
+        },
+        {
+          "date": "2026-11-16",
+          "close": 625.9315
+        },
+        {
+          "date": "2026-11-17",
+          "close": 618.3973
+        },
+        {
+          "date": "2026-11-18",
+          "close": 615.9092
+        },
+        {
+          "date": "2026-11-19",
+          "close": 595.7646
+        },
+        {
+          "date": "2026-11-20",
+          "close": 560.4116
+        },
+        {
+          "date": "2026-11-23",
+          "close": 597.1435
+        },
+        {
+          "date": "2026-11-24",
+          "close": 589.3695
+        },
+        {
+          "date": "2026-11-25",
+          "close": 609.4241
+        },
+        {
+          "date": "2026-11-27",
+          "close": 628.4796
+        },
+        {
+          "date": "2026-11-30",
+          "close": 632.9861
+        },
+        {
+          "date": "2026-12-01",
+          "close": 647.475
+        },
+        {
+          "date": "2026-12-02",
+          "close": 645.8063
+        },
+        {
+          "date": "2026-12-03",
+          "close": 627.0307
+        },
+        {
+          "date": "2026-12-04",
+          "close": 625.2221
+        },
+        {
+          "date": "2026-12-07",
+          "close": 650.103
+        },
+        {
+          "date": "2026-12-08",
+          "close": 660.1154
+        },
+        {
+          "date": "2026-12-09",
+          "close": 650.6726
+        },
+        {
+          "date": "2026-12-10",
+          "close": 648.8441
+        },
+        {
+          "date": "2026-12-11",
+          "close": 686.815
+        },
+        {
+          "date": "2026-12-14",
+          "close": 659.14
+        },
+        {
+          "date": "2026-12-15",
+          "close": 657.72
+        },
+        {
+          "date": "2026-12-16",
+          "close": 677.91
+        },
+        {
+          "date": "2026-12-17",
+          "close": 703.8
+        }
+      ],
+      "news": [
+        {
+          "title": "IAS Expands Meta Threads Measurement to Include Viewability and Invalid Traffic",
+          "url": "https://finance.yahoo.com/media-advertising/articles/ias-expands-meta-threads-measurement-133000257.html",
+          "publisher": "Business Wire",
+          "published_at": "2026-12-18T13:30:00+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "US Equity Futures Mostly Lower Pre-Bell as Tech Stock Rally Halts",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-125755097.html",
+          "publisher": "MT Newswires",
+          "published_at": "2026-12-18T12:57:55+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Meta Loses High Court Challenge Against Ofcom Over Online Safety Act Fees and Penalties",
+          "url": "https://finance.yahoo.com/media-advertising/articles/meta-loses-high-court-challenge-125122758.html",
+          "publisher": "InvestorsHub",
+          "published_at": "2026-12-18T12:51:22+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "AI Bubble Or Boom? Why The Answer May Lie In Token Economics.",
+          "url": "https://finance.yahoo.com/m/5ae1c472-e7c2-3e7e-a5ad-82db683d7ab8/ai-bubble-or-boom%3F-why-the.html",
+          "publisher": "Investor's Business Daily",
+          "published_at": "2026-12-18T12:34:02+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Update: Market Chatter: Meta Platforms Launches AI Limits for Employees to Curb Costs",
+          "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-meta-platforms-launches-115753383.html",
+          "publisher": "MT Newswires",
+          "published_at": "2026-12-18T11:57:53+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        }
+      ],
+      "filings": [],
+      "errors": [
+        "SEC filings unavailable: HTTPError"
+      ],
+      "signal_score": 89,
+      "stance": "Constructive",
+      "risk_level": "elevated",
+      "rationale": [
+        "Price is above its 20-day trend.",
+        "Price remains above its 50-day trend.",
+        "Twenty-session momentum is positive at 14.3%.",
+        "RSI is in a constructive, non-extreme range."
+      ],
+      "catalysts": [
+        {
+          "type": "earnings",
+          "date": "2027-01-27",
+          "label": "Earnings in 40 days"
+        }
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "name": "AVGO",
+      "currency": "USD",
+      "price": 389.05,
+      "previous_close": 360.68,
+      "change_pct": 7.8657,
+      "return_5d_pct": 20.5758,
+      "return_20d_pct": 9.8856,
+      "ema20": 339.0753,
+      "ema50": 338.9872,
+      "rsi14": 67.0423,
+      "atr_pct": 4.975,
+      "volume_ratio": 1.2404,
+      "volatility20_pct": 75.3874,
+      "market_cap": 1861205922284.0017,
+      "next_earnings": "2027-03-03",
+      "earnings_days": 75,
+      "chart": [
+        {
+          "date": "2026-09-24",
+          "close": 350.36
+        },
+        {
+          "date": "2026-09-25",
+          "close": 352.81
+        },
+        {
+          "date": "2026-09-28",
+          "close": 349.57
+        },
+        {
+          "date": "2026-09-29",
+          "close": 355.1
+        },
+        {
+          "date": "2026-09-30",
+          "close": 351.19
+        },
+        {
+          "date": "2026-10-01",
+          "close": 343.64
+        },
+        {
+          "date": "2026-10-02",
+          "close": 355.14
+        },
+        {
+          "date": "2026-10-05",
+          "close": 362.51
+        },
+        {
+          "date": "2026-10-06",
+          "close": 375.81
+        },
+        {
+          "date": "2026-10-07",
+          "close": 376.51
+        },
+        {
+          "date": "2026-10-08",
+          "close": 360.14
+        },
+        {
+          "date": "2026-10-09",
+          "close": 361.54
+        },
+        {
+          "date": "2026-10-12",
+          "close": 354.73
+        },
+        {
+          "date": "2026-10-13",
+          "close": 357.31
+        },
+        {
+          "date": "2026-10-14",
+          "close": 346.25
+        },
+        {
+          "date": "2026-10-15",
+          "close": 344.33
+        },
+        {
+          "date": "2026-10-16",
+          "close": 328.75
+        },
+        {
+          "date": "2026-10-19",
+          "close": 334.59
+        },
+        {
+          "date": "2026-10-20",
+          "close": 334.37
+        },
+        {
+          "date": "2026-10-21",
+          "close": 337.8
+        },
+        {
+          "date": "2026-10-22",
+          "close": 323.24
+        },
+        {
+          "date": "2026-10-23",
+          "close": 321.68
+        },
+        {
+          "date": "2026-10-26",
+          "close": 329.17
+        },
+        {
+          "date": "2026-10-27",
+          "close": 342.33
+        },
+        {
+          "date": "2026-10-28",
+          "close": 351.81
+        },
+        {
+          "date": "2026-10-29",
+          "close": 345.0
+        },
+        {
+          "date": "2026-10-30",
+          "close": 326.08
+        },
+        {
+          "date": "2026-11-02",
+          "close": 322.23
+        },
+        {
+          "date": "2026-11-03",
+          "close": 332.13
+        },
+        {
+          "date": "2026-11-04",
+          "close": 325.48
+        },
+        {
+          "date": "2026-11-05",
+          "close": 291.53
+        },
+        {
+          "date": "2026-11-06",
+          "close": 293.69
+        },
+        {
+          "date": "2026-11-09",
+          "close": 319.48
+        },
+        {
+          "date": "2026-11-10",
+          "close": 331.98
+        },
+        {
+          "date": "2026-11-11",
+          "close": 345.22
+        },
+        {
+          "date": "2026-11-12",
+          "close": 364.36
+        },
+        {
+          "date": "2026-11-13",
+          "close": 347.01
+        },
+        {
+          "date": "2026-11-16",
+          "close": 333.4
+        },
+        {
+          "date": "2026-11-17",
+          "close": 341.6
+        },
+        {
+          "date": "2026-11-18",
+          "close": 354.05
+        },
+        {
+          "date": "2026-11-19",
+          "close": 346.65
+        },
+        {
+          "date": "2026-11-20",
+          "close": 304.41
+        },
+        {
+          "date": "2026-11-23",
+          "close": 313.55
+        },
+        {
+          "date": "2026-11-24",
+          "close": 301.08
+        },
+        {
+          "date": "2026-11-25",
+          "close": 300.86
+        },
+        {
+          "date": "2026-11-27",
+          "close": 312.34
+        },
+        {
+          "date": "2026-11-30",
+          "close": 324.3
+        },
+        {
+          "date": "2026-12-01",
+          "close": 341.86
+        },
+        {
+          "date": "2026-12-02",
+          "close": 340.36
+        },
+        {
+          "date": "2026-12-03",
+          "close": 344.08
+        },
+        {
+          "date": "2026-12-04",
+          "close": 317.18
+        },
+        {
+          "date": "2026-12-07",
+          "close": 310.22
+        },
+        {
+          "date": "2026-12-08",
+          "close": 312.04
+        },
+        {
+          "date": "2026-12-09",
+          "close": 316.37
+        },
+        {
+          "date": "2026-12-10",
+          "close": 322.66
+        },
+        {
+          "date": "2026-12-11",
+          "close": 350.8
+        },
+        {
+          "date": "2026-12-14",
+          "close": 348.12
+        },
+        {
+          "date": "2026-12-15",
+          "close": 349.95
+        },
+        {
+          "date": "2026-12-16",
+          "close": 360.68
+        },
+        {
+          "date": "2026-12-17",
+          "close": 389.05
+        }
+      ],
+      "news": [
+        {
+          "title": "What Would A Short Seller Say About Astera Labs Stock?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/short-seller-astera-labs-stock-132957826.html",
+          "publisher": "Trefis",
+          "published_at": "2026-12-18T13:29:57+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Qualcomm's Latest Layoffs Expose a Bigger AI Challenge",
+          "url": "https://finance.yahoo.com/technology/ai/articles/qualcomms-latest-layoffs-expose-bigger-132723689.html",
+          "publisher": "GuruFocus.com",
+          "published_at": "2026-12-18T13:27:23+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Prediction: Broadcom Will Become a $5 Trillion Company by 2029. Here’s the Math.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/prediction-broadcom-become-5-trillion-132002159.html",
+          "publisher": "Motley Fool",
+          "published_at": "2026-12-18T13:20:02+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys",
+          "url": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-techs-fall.html",
+          "publisher": "Investor's Business Daily",
+          "published_at": "2026-12-18T13:04:25+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Wells Fargo Sees AMD Stock at $650, Names It a Top 2027 Pick",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-sees-amd-stock-130312105.html",
+          "publisher": "24/7 Wall St.",
+          "published_at": "2026-12-18T13:03:12+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        }
+      ],
+      "filings": [],
+      "errors": [
+        "SEC filings unavailable: HTTPError"
+      ],
+      "signal_score": 85,
+      "stance": "Constructive",
+      "risk_level": "high",
+      "rationale": [
+        "Price is above its 20-day trend.",
+        "Price remains above its 50-day trend.",
+        "Twenty-session momentum is positive at 9.9%.",
+        "RSI is in a constructive, non-extreme range."
+      ],
+      "catalysts": [
+        {
+          "type": "earnings",
+          "date": "2027-03-03",
+          "label": "Earnings in 75 days"
+        }
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "name": "AMZN",
+      "currency": "USD",
+      "price": 259.43,
+      "previous_close": 250.29,
+      "change_pct": 3.6518,
+      "return_5d_pct": 3.8177,
+      "return_20d_pct": -3.1038,
+      "ema20": 255.4067,
+      "ema50": 255.78,
+      "rsi14": 53.3035,
+      "atr_pct": 3.2577,
+      "volume_ratio": 1.0909,
+      "volatility20_pct": 36.8958,
+      "market_cap": 2805252391527.7896,
+      "next_earnings": "2027-02-04",
+      "earnings_days": 48,
+      "chart": [
+        {
+          "date": "2026-09-24",
+          "close": 249.38
+        },
+        {
+          "date": "2026-09-25",
+          "close": 249.67
+        },
+        {
+          "date": "2026-09-28",
+          "close": 246.15
+        },
+        {
+          "date": "2026-09-29",
+          "close": 246.67
+        },
+        {
+          "date": "2026-09-30",
+          "close": 249.15
+        },
+        {
+          "date": "2026-10-01",
+          "close": 248.23
+        },
+        {
+          "date": "2026-10-02",
+          "close": 251.52
+        },
+        {
+          "date": "2026-10-05",
+          "close": 251.4
+        },
+        {
+          "date": "2026-10-06",
+          "close": 256.29
+        },
+        {
+          "date": "2026-10-07",
+          "close": 259.92
+        },
+        {
+          "date": "2026-10-08",
+          "close": 254.06
+        },
+        {
+          "date": "2026-10-09",
+          "close": 262.43
+        },
+        {
+          "date": "2026-10-12",
+          "close": 259.53
+        },
+        {
+          "date": "2026-10-13",
+          "close": 258.58
+        },
+        {
+          "date": "2026-10-14",
+          "close": 254.08
+        },
+        {
+          "date": "2026-10-15",
+          "close": 254.76
+        },
+        {
+          "date": "2026-10-16",
+          "close": 250.0
+        },
+        {
+          "date": "2026-10-19",
+          "close": 262.45
+        },
+        {
+          "date": "2026-10-20",
+          "close": 262.63
+        },
+        {
+          "date": "2026-10-21",
+          "close": 262.37
+        },
+        {
+          "date": "2026-10-22",
+          "close": 250.38
+        },
+        {
+          "date": "2026-10-23",
+          "close": 248.0
+        },
+        {
+          "date": "2026-10-26",
+          "close": 249.09
+        },
+        {
+          "date": "2026-10-27",
+          "close": 253.1
+        },
+        {
+          "date": "2026-10-28",
+          "close": 254.6
+        },
+        {
+          "date": "2026-10-29",
+          "close": 243.79
+        },
+        {
+          "date": "2026-10-30",
+          "close": 240.35
+        },
+        {
+          "date": "2026-11-02",
+          "close": 245.63
+        },
+        {
+          "date": "2026-11-03",
+          "close": 250.69
+        },
+        {
+          "date": "2026-11-04",
+          "close": 266.03
+        },
+        {
+          "date": "2026-11-05",
+          "close": 260.21
+        },
+        {
+          "date": "2026-11-06",
+          "close": 259.3
+        },
+        {
+          "date": "2026-11-09",
+          "close": 266.93
+        },
+        {
+          "date": "2026-11-10",
+          "close": 270.87
+        },
+        {
+          "date": "2026-11-11",
+          "close": 266.17
+        },
+        {
+          "date": "2026-11-12",
+          "close": 267.44
+        },
+        {
+          "date": "2026-11-13",
+          "close": 266.66
+        },
+        {
+          "date": "2026-11-16",
+          "close": 257.75
+        },
+        {
+          "date": "2026-11-17",
+          "close": 257.89
+        },
+        {
+          "date": "2026-11-18",
+          "close": 267.74
+        },
+        {
+          "date": "2026-11-19",
+          "close": 257.37
+        },
+        {
+          "date": "2026-11-20",
+          "close": 246.82
+        },
+        {
+          "date": "2026-11-23",
+          "close": 255.39
+        },
+        {
+          "date": "2026-11-24",
+          "close": 252.29
+        },
+        {
+          "date": "2026-11-25",
+          "close": 244.43
+        },
+        {
+          "date": "2026-11-27",
+          "close": 254.12
+        },
+        {
+          "date": "2026-11-30",
+          "close": 258.74
+        },
+        {
+          "date": "2026-12-01",
+          "close": 262.48
+        },
+        {
+          "date": "2026-12-02",
+          "close": 262.47
+        },
+        {
+          "date": "2026-12-03",
+          "close": 258.78
+        },
+        {
+          "date": "2026-12-04",
+          "close": 254.52
+        },
+        {
+          "date": "2026-12-07",
+          "close": 255.26
+        },
+        {
+          "date": "2026-12-08",
+          "close": 259.43
+        },
+        {
+          "date": "2026-12-09",
+          "close": 257.55
+        },
+        {
+          "date": "2026-12-10",
+          "close": 249.89
+        },
+        {
+          "date": "2026-12-11",
+          "close": 252.39
+        },
+        {
+          "date": "2026-12-14",
+          "close": 253.28
+        },
+        {
+          "date": "2026-12-15",
+          "close": 250.87
+        },
+        {
+          "date": "2026-12-16",
+          "close": 250.29
+        },
+        {
+          "date": "2026-12-17",
+          "close": 259.43
+        }
+      ],
+      "news": [
+        {
+          "title": "Amazon Stock: Can AWS Reach $1 Trillion In Time?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-aws-reach-1-131441715.html",
+          "publisher": "Trefis",
+          "published_at": "2026-12-18T13:14:41+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Seraphina Files Lawsuit Against Codeage for False Advertising, Alleging that Codeage's Liposomal C15:0+ Contains Little to No Detectable C15:0",
+          "url": "https://finance.yahoo.com/healthcare/articles/seraphina-files-lawsuit-against-codeage-130000150.html",
+          "publisher": "PR Newswire",
+          "published_at": "2026-12-18T13:00:00+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Market Chatter: Netflix, Amazon and Disney Face Potential EU Streaming Rule Changes Targeting UK Production Loophole",
+          "url": "https://finance.yahoo.com/media-advertising/articles/market-chatter-netflix-amazon-disney-125155941.html",
+          "publisher": "MT Newswires",
+          "published_at": "2026-12-18T12:51:55+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "AI Bubble Or Boom? Why The Answer May Lie In Token Economics.",
+          "url": "https://finance.yahoo.com/m/5ae1c472-e7c2-3e7e-a5ad-82db683d7ab8/ai-bubble-or-boom%3F-why-the.html",
+          "publisher": "Investor's Business Daily",
+          "published_at": "2026-12-18T12:34:02+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "The Morning Risk Report: Lutnick Faces Bipartisan Grilling",
+          "url": "https://finance.yahoo.com/m/0bee8222-b658-342d-9caf-71c06beb6210/the-morning-risk-report%3A.html",
+          "publisher": "The Wall Street Journal",
+          "published_at": "2026-12-18T12:31:00+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        }
+      ],
+      "filings": [],
+      "errors": [
+        "SEC filings unavailable: HTTPError"
+      ],
+      "signal_score": 76,
+      "stance": "Constructive",
+      "risk_level": "elevated",
+      "rationale": [
+        "Price is above its 20-day trend.",
+        "Price remains above its 50-day trend.",
+        "Twenty-session momentum is negative at -3.1%.",
+        "RSI is in a constructive, non-extreme range."
+      ],
+      "catalysts": [
+        {
+          "type": "earnings",
+          "date": "2027-02-04",
+          "label": "Earnings in 48 days"
+        }
+      ]
+    },
+    {
+      "ticker": "SNDK",
+      "name": "SNDK",
+      "currency": "USD",
+      "price": 96.55,
+      "previous_close": 92.01,
+      "change_pct": 4.9342,
+      "return_5d_pct": 13.0165,
+      "return_20d_pct": -0.4921,
+      "ema20": 94.8094,
+      "ema50": 120.1133,
+      "rsi14": 47.5823,
+      "atr_pct": 10.6303,
+      "volume_ratio": 0.9391,
+      "volatility20_pct": 133.3754,
+      "market_cap": 109904308999.8615,
+      "next_earnings": "2027-02-10",
+      "earnings_days": 54,
+      "chart": [
+        {
+          "date": "2026-09-24",
+          "close": 219.2025
+        },
+        {
+          "date": "2026-09-25",
+          "close": 222.225
+        },
+        {
+          "date": "2026-09-28",
+          "close": 214.1113
+        },
+        {
+          "date": "2026-09-29",
+          "close": 216.22
+        },
+        {
+          "date": "2026-09-30",
+          "close": 217.4863
+        },
+        {
+          "date": "2026-10-01",
+          "close": 223.4612
+        },
+        {
+          "date": "2026-10-02",
+          "close": 214.9987
+        },
+        {
+          "date": "2026-10-05",
+          "close": 213.02
+        },
+        {
+          "date": "2026-10-06",
+          "close": 207.5575
+        },
+        {
+          "date": "2026-10-07",
+          "close": 211.5525
+        },
+        {
+          "date": "2026-10-08",
+          "close": 201.1825
+        },
+        {
+          "date": "2026-10-09",
+          "close": 197.7275
+        },
+        {
+          "date": "2026-10-12",
+          "close": 185.9162
+        },
+        {
+          "date": "2026-10-13",
+          "close": 185.2912
+        },
+        {
+          "date": "2026-10-14",
+          "close": 175.4175
+        },
+        {
+          "date": "2026-10-15",
+          "close": 174.3537
+        },
+        {
+          "date": "2026-10-16",
+          "close": 162.4125
+        },
+        {
+          "date": "2026-10-19",
+          "close": 171.39
+        },
+        {
+          "date": "2026-10-20",
+          "close": 170.6725
+        },
+        {
+          "date": "2026-10-21",
+          "close": 172.2775
+        },
+        {
+          "date": "2026-10-22",
+          "close": 157.6163
+        },
+        {
+          "date": "2026-10-23",
+          "close": 154.7538
+        },
+        {
+          "date": "2026-10-26",
+          "close": 156.9475
+        },
+        {
+          "date": "2026-10-27",
+          "close": 163.105
+        },
+        {
+          "date": "2026-10-28",
+          "close": 175.5963
+        },
+        {
+          "date": "2026-10-29",
+          "close": 166.2563
+        },
+        {
+          "date": "2026-10-30",
+          "close": 143.8613
+        },
+        {
+          "date": "2026-11-02",
+          "close": 134.385
+        },
+        {
+          "date": "2026-11-03",
+          "close": 140.815
+        },
+        {
+          "date": "2026-11-04",
+          "close": 129.675
+        },
+        {
+          "date": "2026-11-05",
+          "close": 100.8037
+        },
+        {
+          "date": "2026-11-06",
+          "close": 104.3825
+        },
+        {
+          "date": "2026-11-09",
+          "close": 110.8138
+        },
+        {
+          "date": "2026-11-10",
+          "close": 107.4987
+        },
+        {
+          "date": "2026-11-11",
+          "close": 122.2113
+        },
+        {
+          "date": "2026-11-12",
+          "close": 117.1825
+        },
+        {
+          "date": "2026-11-13",
+          "close": 110.6263
+        },
+        {
+          "date": "2026-11-16",
+          "close": 101.1387
+        },
+        {
+          "date": "2026-11-17",
+          "close": 99.655
+        },
+        {
+          "date": "2026-11-18",
+          "close": 97.0275
+        },
+        {
+          "date": "2026-11-19",
+          "close": 94.395
+        },
+        {
+          "date": "2026-11-20",
+          "close": 79.24
+        },
+        {
+          "date": "2026-11-23",
+          "close": 87.71
+        },
+        {
+          "date": "2026-11-24",
+          "close": 77.95
+        },
+        {
+          "date": "2026-11-25",
+          "close": 73.61
+        },
+        {
+          "date": "2026-11-27",
+          "close": 85.36
+        },
+        {
+          "date": "2026-11-30",
+          "close": 89.83
+        },
+        {
+          "date": "2026-12-01",
+          "close": 93.87
+        },
+        {
+          "date": "2026-12-02",
+          "close": 90.07
+        },
+        {
+          "date": "2026-12-03",
+          "close": 101.12
+        },
+        {
+          "date": "2026-12-04",
+          "close": 102.46
+        },
+        {
+          "date": "2026-12-07",
+          "close": 90.83
+        },
+        {
+          "date": "2026-12-08",
+          "close": 89.6
+        },
+        {
+          "date": "2026-12-09",
+          "close": 93.42
+        },
+        {
+          "date": "2026-12-10",
+          "close": 85.43
+        },
+        {
+          "date": "2026-12-11",
+          "close": 85.59
+        },
+        {
+          "date": "2026-12-14",
+          "close": 86.2
+        },
+        {
+          "date": "2026-12-15",
+          "close": 82.25
+        },
+        {
+          "date": "2026-12-16",
+          "close": 92.01
+        },
+        {
+          "date": "2026-12-17",
+          "close": 96.55
+        }
+      ],
+      "news": [
+        {
+          "title": "SanDisk Trades at $97 With an 80% Gross Margin So I Keep Buying Before Memory’s Next Pricing Reset",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-trades-97-80-gross-133930678.html",
+          "publisher": "24/7 Wall St.",
+          "published_at": "2026-12-18T13:39:30+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Micron's monster quarter came with a nasty surprise for AI investors",
+          "url": "https://finance.yahoo.com/markets/stocks/article/microns-monster-quarter-came-with-a-nasty-surprise-for-ai-investors-133516135.html",
+          "publisher": "Yahoo Finance",
+          "published_at": "2026-12-18T13:35:16+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Micron's $27 Billion In Deposits Isn't A Stock Floor",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/microns-27-billion-deposits-isnt-130811084.html",
+          "publisher": "Trefis",
+          "published_at": "2026-12-18T13:08:11+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys",
+          "url": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-techs-fall.html",
+          "publisher": "Investor's Business Daily",
+          "published_at": "2026-12-18T13:04:25+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "US Semiconductor Shares Decline as Micron Revenue Outlook Overshadows First-Quarter Earnings Beat",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-semiconductor-shares-decline-micron-125523054.html",
+          "publisher": "InvestorsHub",
+          "published_at": "2026-12-18T12:55:23+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        }
+      ],
+      "filings": [],
+      "errors": [
+        "SEC filings unavailable: HTTPError"
+      ],
+      "signal_score": 58,
+      "stance": "Watch",
+      "risk_level": "high",
+      "rationale": [
+        "Price is above its 20-day trend.",
+        "Price is below its 50-day trend.",
+        "Twenty-session momentum is negative at -0.5%.",
+        "RSI is in a constructive, non-extreme range."
+      ],
+      "catalysts": [
+        {
+          "type": "earnings",
+          "date": "2027-02-10",
+          "label": "Earnings in 54 days"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "GOOGL",
+      "currency": "USD",
+      "price": 279.92,
+      "previous_close": 266.0,
+      "change_pct": 5.2331,
+      "return_5d_pct": 2.9193,
+      "return_20d_pct": -0.8158,
+      "ema20": 279.6223,
+      "ema50": 295.3387,
+      "rsi14": 47.781,
+      "atr_pct": 3.6676,
+      "volume_ratio": 0.9548,
+      "volatility20_pct": 48.2317,
+      "market_cap": 3441336645080.5664,
+      "next_earnings": "2027-02-03",
+      "earnings_days": 47,
+      "chart": [
+        {
+          "date": "2026-09-24",
+          "close": 342.0961
+        },
+        {
+          "date": "2026-09-25",
+          "close": 343.6549
+        },
+        {
+          "date": "2026-09-28",
+          "close": 342.4858
+        },
+        {
+          "date": "2026-09-29",
+          "close": 340.6572
+        },
+        {
+          "date": "2026-09-30",
+          "close": 343.8148
+        },
+        {
+          "date": "2026-10-01",
+          "close": 337.9792
+        },
+        {
+          "date": "2026-10-02",
+          "close": 343.2352
+        },
+        {
+          "date": "2026-10-05",
+          "close": 346.2029
+        },
+        {
+          "date": "2026-10-06",
+          "close": 347.412
+        },
+        {
+          "date": "2026-10-07",
+          "close": 350.2298
+        },
+        {
+          "date": "2026-10-08",
+          "close": 348.0215
+        },
+        {
+          "date": "2026-10-09",
+          "close": 351.3889
+        },
+        {
+          "date": "2026-10-12",
+          "close": 352.4481
+        },
+        {
+          "date": "2026-10-13",
+          "close": 353.5073
+        },
+        {
+          "date": "2026-10-14",
+          "close": 347.372
+        },
+        {
+          "date": "2026-10-15",
+          "close": 348.9508
+        },
+        {
+          "date": "2026-10-16",
+          "close": 340.3275
+        },
+        {
+          "date": "2026-10-19",
+          "close": 343.9147
+        },
+        {
+          "date": "2026-10-20",
+          "close": 340.0177
+        },
+        {
+          "date": "2026-10-21",
+          "close": 334.502
+        },
+        {
+          "date": "2026-10-22",
+          "close": 323.9701
+        },
+        {
+          "date": "2026-10-23",
+          "close": 319.9632
+        },
+        {
+          "date": "2026-10-26",
+          "close": 316.5558
+        },
+        {
+          "date": "2026-10-27",
+          "close": 320.3329
+        },
+        {
+          "date": "2026-10-28",
+          "close": 324.6396
+        },
+        {
+          "date": "2026-10-29",
+          "close": 283.6012
+        },
+        {
+          "date": "2026-10-30",
+          "close": 279.6243
+        },
+        {
+          "date": "2026-11-02",
+          "close": 278.7749
+        },
+        {
+          "date": "2026-11-03",
+          "close": 279.8141
+        },
+        {
+          "date": "2026-11-04",
+          "close": 288.7073
+        },
+        {
+          "date": "2026-11-05",
+          "close": 282.3522
+        },
+        {
+          "date": "2026-11-06",
+          "close": 284.5605
+        },
+        {
+          "date": "2026-11-09",
+          "close": 287.9279
+        },
+        {
+          "date": "2026-11-10",
+          "close": 287.1585
+        },
+        {
+          "date": "2026-11-11",
+          "close": 293.2238
+        },
+        {
+          "date": "2026-11-12",
+          "close": 298.4698
+        },
+        {
+          "date": "2026-11-13",
+          "close": 295.542
+        },
+        {
+          "date": "2026-11-16",
+          "close": 283.5013
+        },
+        {
+          "date": "2026-11-17",
+          "close": 279.984
+        },
+        {
+          "date": "2026-11-18",
+          "close": 282.2223
+        },
+        {
+          "date": "2026-11-19",
+          "close": 272.4498
+        },
+        {
+          "date": "2026-11-20",
+          "close": 265.0855
+        },
+        {
+          "date": "2026-11-23",
+          "close": 281.8825
+        },
+        {
+          "date": "2026-11-24",
+          "close": 278.8349
+        },
+        {
+          "date": "2026-11-25",
+          "close": 272.8895
+        },
+        {
+          "date": "2026-11-27",
+          "close": 274.748
+        },
+        {
+          "date": "2026-11-30",
+          "close": 294.9325
+        },
+        {
+          "date": "2026-12-01",
+          "close": 299.7488
+        },
+        {
+          "date": "2026-12-02",
+          "close": 291.4052
+        },
+        {
+          "date": "2026-12-03",
+          "close": 291.4851
+        },
+        {
+          "date": "2026-12-04",
+          "close": 285.17
+        },
+        {
+          "date": "2026-12-07",
+          "close": 287.75
+        },
+        {
+          "date": "2026-12-08",
+          "close": 284.55
+        },
+        {
+          "date": "2026-12-09",
+          "close": 282.54
+        },
+        {
+          "date": "2026-12-10",
+          "close": 271.98
+        },
+        {
+          "date": "2026-12-11",
+          "close": 268.85
+        },
+        {
+          "date": "2026-12-14",
+          "close": 266.59
+        },
+        {
+          "date": "2026-12-15",
+          "close": 262.57
+        },
+        {
+          "date": "2026-12-16",
+          "close": 266.0
+        },
+        {
+          "date": "2026-12-17",
+          "close": 279.92
+        }
+      ],
+      "news": [
+        {
+          "title": "Peter Thiel's AI Bet Signals Shift for Software Stocks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/peter-thiels-ai-bet-signals-132211531.html",
+          "publisher": "GuruFocus.com",
+          "published_at": "2026-12-18T13:22:11+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Amazon Stock: Can AWS Reach $1 Trillion In Time?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-aws-reach-1-131441715.html",
+          "publisher": "Trefis",
+          "published_at": "2026-12-18T13:14:41+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "SPY Rose 3% Thursday. Most Second Rallies Have Failed",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/spy-rose-3-thursday-most-131017974.html",
+          "publisher": "Trefis",
+          "published_at": "2026-12-18T13:10:17+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Rezolve AI Is Buying Time, But Can Its Stock Shake Off the Short Sellers?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rezolve-ai-buying-time-stock-131000224.html",
+          "publisher": "MarketBeat",
+          "published_at": "2026-12-18T13:10:00+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Big Tech Relief Rallies Inside a Selloff Usually Go One of Two Ways",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/big-tech-relief-rallies-inside-124847095.html",
+          "publisher": "24/7 Wall St.",
+          "published_at": "2026-12-18T12:48:47+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        }
+      ],
+      "filings": [],
+      "errors": [
+        "SEC filings unavailable: HTTPError"
+      ],
+      "signal_score": 57,
+      "stance": "Watch",
+      "risk_level": "high",
+      "rationale": [
+        "Price is above its 20-day trend.",
+        "Price is below its 50-day trend.",
+        "Twenty-session momentum is negative at -0.8%.",
+        "RSI is in a constructive, non-extreme range."
+      ],
+      "catalysts": [
+        {
+          "type": "earnings",
+          "date": "2027-02-03",
+          "label": "Earnings in 47 days"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "name": "TSLA",
+      "currency": "USD",
+      "price": 376.03,
+      "previous_close": 363.56,
+      "change_pct": 3.43,
+      "return_5d_pct": 8.095,
+      "return_20d_pct": -2.0041,
+      "ema20": 375.9323,
+      "ema50": 377.8191,
+      "rsi14": 49.416,
+      "atr_pct": 4.8991,
+      "volume_ratio": 0.7358,
+      "volatility20_pct": 71.7621,
+      "market_cap": 1486355565609.236,
+      "next_earnings": "2027-01-27",
+      "earnings_days": 40,
+      "chart": [
+        {
+          "date": "2026-09-24",
+          "close": 377.94
+        },
+        {
+          "date": "2026-09-25",
+          "close": 372.11
+        },
+        {
+          "date": "2026-09-28",
+          "close": 357.45
+        },
+        {
+          "date": "2026-09-29",
+          "close": 352.84
+        },
+        {
+          "date": "2026-09-30",
+          "close": 354.81
+        },
+        {
+          "date": "2026-10-01",
+          "close": 354.11
+        },
+        {
+          "date": "2026-10-02",
+          "close": 370.59
+        },
+        {
+          "date": "2026-10-05",
+          "close": 378.73
+        },
+        {
+          "date": "2026-10-06",
+          "close": 380.68
+        },
+        {
+          "date": "2026-10-07",
+          "close": 377.81
+        },
+        {
+          "date": "2026-10-08",
+          "close": 375.0
+        },
+        {
+          "date": "2026-10-09",
+          "close": 382.7
+        },
+        {
+          "date": "2026-10-12",
+          "close": 378.03
+        },
+        {
+          "date": "2026-10-13",
+          "close": 375.23
+        },
+        {
+          "date": "2026-10-14",
+          "close": 367.16
+        },
+        {
+          "date": "2026-10-15",
+          "close": 362.44
+        },
+        {
+          "date": "2026-10-16",
+          "close": 354.72
+        },
+        {
+          "date": "2026-10-19",
+          "close": 368.06
+        },
+        {
+          "date": "2026-10-20",
+          "close": 373.71
+        },
+        {
+          "date": "2026-10-21",
+          "close": 386.47
+        },
+        {
+          "date": "2026-10-22",
+          "close": 374.58
+        },
+        {
+          "date": "2026-10-23",
+          "close": 372.22
+        },
+        {
+          "date": "2026-10-26",
+          "close": 391.62
+        },
+        {
+          "date": "2026-10-27",
+          "close": 407.46
+        },
+        {
+          "date": "2026-10-28",
+          "close": 404.22
+        },
+        {
+          "date": "2026-10-29",
+          "close": 403.3
+        },
+        {
+          "date": "2026-10-30",
+          "close": 399.81
+        },
+        {
+          "date": "2026-11-02",
+          "close": 403.82
+        },
+        {
+          "date": "2026-11-03",
+          "close": 398.5
+        },
+        {
+          "date": "2026-11-04",
+          "close": 385.19
+        },
+        {
+          "date": "2026-11-05",
+          "close": 343.69
+        },
+        {
+          "date": "2026-11-06",
+          "close": 358.22
+        },
+        {
+          "date": "2026-11-09",
+          "close": 378.05
+        },
+        {
+          "date": "2026-11-10",
+          "close": 379.78
+        },
+        {
+          "date": "2026-11-11",
+          "close": 390.84
+        },
+        {
+          "date": "2026-11-12",
+          "close": 397.45
+        },
+        {
+          "date": "2026-11-13",
+          "close": 390.22
+        },
+        {
+          "date": "2026-11-16",
+          "close": 379.74
+        },
+        {
+          "date": "2026-11-17",
+          "close": 380.11
+        },
+        {
+          "date": "2026-11-18",
+          "close": 383.72
+        },
+        {
+          "date": "2026-11-19",
+          "close": 374.41
+        },
+        {
+          "date": "2026-11-20",
+          "close": 345.82
+        },
+        {
+          "date": "2026-11-23",
+          "close": 385.46
+        },
+        {
+          "date": "2026-11-24",
+          "close": 384.68
+        },
+        {
+          "date": "2026-11-25",
+          "close": 380.14
+        },
+        {
+          "date": "2026-11-27",
+          "close": 400.0
+        },
+        {
+          "date": "2026-11-30",
+          "close": 413.73
+        },
+        {
+          "date": "2026-12-01",
+          "close": 424.46
+        },
+        {
+          "date": "2026-12-02",
+          "close": 424.59
+        },
+        {
+          "date": "2026-12-03",
+          "close": 424.76
+        },
+        {
+          "date": "2026-12-04",
+          "close": 410.65
+        },
+        {
+          "date": "2026-12-07",
+          "close": 368.12
+        },
+        {
+          "date": "2026-12-08",
+          "close": 364.7
+        },
+        {
+          "date": "2026-12-09",
+          "close": 349.02
+        },
+        {
+          "date": "2026-12-10",
+          "close": 347.87
+        },
+        {
+          "date": "2026-12-11",
+          "close": 349.17
+        },
+        {
+          "date": "2026-12-14",
+          "close": 362.57
+        },
+        {
+          "date": "2026-12-15",
+          "close": 366.18
+        },
+        {
+          "date": "2026-12-16",
+          "close": 363.56
+        },
+        {
+          "date": "2026-12-17",
+          "close": 376.03
+        }
+      ],
+      "news": [
+        {
+          "title": "Tesla Halts Cybercab Service After Driverless Taxi Crashes Into Roadside Barrier",
+          "url": "https://finance.yahoo.com/technology/ai/articles/tesla-halts-cybercab-driverless-taxi-131925000.html",
+          "publisher": "GuruFocus.com",
+          "published_at": "2026-12-18T13:19:25+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Seaport Global Securities Adjusts Tesla Price Target to $483 From $475",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/seaport-global-securities-adjusts-tesla-130059965.html",
+          "publisher": "MT Newswires",
+          "published_at": "2026-12-18T13:00:59+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "EVDANCE Launches Side-Exit NACS Wall Chargers as Christmas Approaches, Offering 25% Holiday Savings",
+          "url": "https://finance.yahoo.com/energy/articles/evdance-launches-side-exit-nacs-130000009.html",
+          "publisher": "GlobeNewswire",
+          "published_at": "2026-12-18T13:00:00+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "3 Stocks Ride on SpaceX's Sunday Launch, and TD Cowen Still Sees 47% Upside",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-ride-spacexs-sunday-124831995.html",
+          "publisher": "BeInCrypto",
+          "published_at": "2026-12-18T12:48:31+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
+          "url": "https://finance.yahoo.com/m/1ac7f628-c74c-3eb9-afda-23c88476d978/tesla-cybercab-crash-is-a.html",
+          "publisher": "Barrons.com",
+          "published_at": "2026-12-18T12:18:00+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        }
+      ],
+      "filings": [],
+      "errors": [
+        "SEC filings unavailable: HTTPError"
+      ],
+      "signal_score": 56,
+      "stance": "Watch",
+      "risk_level": "elevated",
+      "rationale": [
+        "Price is above its 20-day trend.",
+        "Price is below its 50-day trend.",
+        "Twenty-session momentum is negative at -2.0%.",
+        "RSI is in a constructive, non-extreme range."
+      ],
+      "catalysts": [
+        {
+          "type": "earnings",
+          "date": "2027-01-27",
+          "label": "Earnings in 40 days"
+        }
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "name": "AAPL",
+      "currency": "USD",
+      "price": 328.73,
+      "previous_close": 326.57,
+      "change_pct": 0.6614,
+      "return_5d_pct": -3.7196,
+      "return_20d_pct": -6.73,
+      "ema20": 341.9276,
+      "ema50": 342.1481,
+      "rsi14": 35.2256,
+      "atr_pct": 2.1432,
+      "volume_ratio": 1.4145,
+      "volatility20_pct": 19.9201,
+      "market_cap": 4777164348515.32,
+      "next_earnings": "2027-01-28",
+      "earnings_days": 41,
+      "chart": [
+        {
+          "date": "2026-09-24",
+          "close": 335.665
+        },
+        {
+          "date": "2026-09-25",
+          "close": 340.8111
+        },
+        {
+          "date": "2026-09-28",
+          "close": 338.1431
+        },
+        {
+          "date": "2026-09-29",
+          "close": 329.1499
+        },
+        {
+          "date": "2026-09-30",
+          "close": 332.7672
+        },
+        {
+          "date": "2026-10-01",
+          "close": 330.0692
+        },
+        {
+          "date": "2026-10-02",
+          "close": 333.4366
+        },
+        {
+          "date": "2026-10-05",
+          "close": 332.6373
+        },
+        {
+          "date": "2026-10-06",
+          "close": 333.3767
+        },
+        {
+          "date": "2026-10-07",
+          "close": 336.4144
+        },
+        {
+          "date": "2026-10-08",
+          "close": 340.1616
+        },
+        {
+          "date": "2026-10-09",
+          "close": 336.3844
+        },
+        {
+          "date": "2026-10-12",
+          "close": 340.7111
+        },
+        {
+          "date": "2026-10-13",
+          "close": 341.0109
+        },
+        {
+          "date": "2026-10-14",
+          "close": 342.6996
+        },
+        {
+          "date": "2026-10-15",
+          "close": 341.7403
+        },
+        {
+          "date": "2026-10-16",
+          "close": 343.1992
+        },
+        {
+          "date": "2026-10-19",
+          "close": 342.6796
+        },
+        {
+          "date": "2026-10-20",
+          "close": 339.2422
+        },
+        {
+          "date": "2026-10-21",
+          "close": 343.7288
+        },
+        {
+          "date": "2026-10-22",
+          "close": 347.9556
+        },
+        {
+          "date": "2026-10-23",
+          "close": 347.466
+        },
+        {
+          "date": "2026-10-26",
+          "close": 343.6489
+        },
+        {
+          "date": "2026-10-27",
+          "close": 346.8365
+        },
+        {
+          "date": "2026-10-28",
+          "close": 343.5689
+        },
+        {
+          "date": "2026-10-29",
+          "close": 348.6451
+        },
+        {
+          "date": "2026-10-30",
+          "close": 344.3683
+        },
+        {
+          "date": "2026-11-02",
+          "close": 338.0631
+        },
+        {
+          "date": "2026-11-03",
+          "close": 331.648
+        },
+        {
+          "date": "2026-11-04",
+          "close": 349.2447
+        },
+        {
+          "date": "2026-11-05",
+          "close": 343.9087
+        },
+        {
+          "date": "2026-11-06",
+          "close": 342.11
+        },
+        {
+          "date": "2026-11-09",
+          "close": 350.4237
+        },
+        {
+          "date": "2026-11-10",
+          "close": 348.2454
+        },
+        {
+          "date": "2026-11-11",
+          "close": 355.36
+        },
+        {
+          "date": "2026-11-12",
+          "close": 354.88
+        },
+        {
+          "date": "2026-11-13",
+          "close": 356.27
+        },
+        {
+          "date": "2026-11-16",
+          "close": 352.78
+        },
+        {
+          "date": "2026-11-17",
+          "close": 351.91
+        },
+        {
+          "date": "2026-11-18",
+          "close": 352.45
+        },
+        {
+          "date": "2026-11-19",
+          "close": 349.21
+        },
+        {
+          "date": "2026-11-20",
+          "close": 342.56
+        },
+        {
+          "date": "2026-11-23",
+          "close": 349.08
+        },
+        {
+          "date": "2026-11-24",
+          "close": 354.07
+        },
+        {
+          "date": "2026-11-25",
+          "close": 355.58
+        },
+        {
+          "date": "2026-11-27",
+          "close": 358.54
+        },
+        {
+          "date": "2026-11-30",
+          "close": 354.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 351.19
+        },
+        {
+          "date": "2026-12-02",
+          "close": 350.95
+        },
+        {
+          "date": "2026-12-03",
+          "close": 346.85
+        },
+        {
+          "date": "2026-12-04",
+          "close": 345.87
+        },
+        {
+          "date": "2026-12-07",
+          "close": 349.46
+        },
+        {
+          "date": "2026-12-08",
+          "close": 354.05
+        },
+        {
+          "date": "2026-12-09",
+          "close": 352.27
+        },
+        {
+          "date": "2026-12-10",
+          "close": 341.43
+        },
+        {
+          "date": "2026-12-11",
+          "close": 338.65
+        },
+        {
+          "date": "2026-12-14",
+          "close": 332.67
+        },
+        {
+          "date": "2026-12-15",
+          "close": 327.68
+        },
+        {
+          "date": "2026-12-16",
+          "close": 326.57
+        },
+        {
+          "date": "2026-12-17",
+          "close": 328.73
+        }
+      ],
+      "news": [
+        {
+          "title": "Qualcomm's Latest Layoffs Expose a Bigger AI Challenge",
+          "url": "https://finance.yahoo.com/technology/ai/articles/qualcomms-latest-layoffs-expose-bigger-132723689.html",
+          "publisher": "GuruFocus.com",
+          "published_at": "2026-12-18T13:27:23+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "VT Gained A Year After 6 Of 9 Dips",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/vt-gained-6-9-dips-131655451.html",
+          "publisher": "Trefis",
+          "published_at": "2026-12-18T13:16:55+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Big Tech Relief Rallies Inside a Selloff Usually Go One of Two Ways",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/big-tech-relief-rallies-inside-124847095.html",
+          "publisher": "24/7 Wall St.",
+          "published_at": "2026-12-18T12:48:47+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Cloud AI Today - Customer Service Revolution Fueled By AI And Cloud Growth",
+          "url": "https://finance.yahoo.com/technology/ai/articles/cloud-ai-today-customer-revolution-123753665.html",
+          "publisher": "Simply Wall St.",
+          "published_at": "2026-12-18T12:37:53+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Apple (AAPL) Stock Could Be 36% Overvalued Despite A Fresh Chip Deal",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-36-121211614.html",
+          "publisher": "Simply Wall St.",
+          "published_at": "2026-12-18T12:12:11+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        }
+      ],
+      "filings": [],
+      "errors": [
+        "SEC filings unavailable: HTTPError"
+      ],
+      "signal_score": 25,
+      "stance": "Cautious",
+      "risk_level": "normal",
+      "rationale": [
+        "Price is below its 20-day trend.",
+        "Price is below its 50-day trend.",
+        "Twenty-session momentum is negative at -6.7%."
+      ],
+      "catalysts": [
+        {
+          "type": "earnings",
+          "date": "2027-01-28",
+          "label": "Earnings in 41 days"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVDA",
+      "currency": "USD",
+      "price": 137.77,
+      "previous_close": 123.28,
+      "change_pct": 11.7537,
+      "return_5d_pct": 9.7157,
+      "return_20d_pct": -8.5916,
+      "ema20": 140.969,
+      "ema50": 165.8054,
+      "rsi14": 43.8952,
+      "atr_pct": 6.9758,
+      "volume_ratio": 1.1695,
+      "volatility20_pct": 140.68,
+      "market_cap": 3306480102539.0625,
+      "next_earnings": "2027-02-24",
+      "earnings_days": 68,
+      "chart": [
+        {
+          "date": "2026-09-24",
+          "close": 224.2216
+        },
+        {
+          "date": "2026-09-25",
+          "close": 224.7109
+        },
+        {
+          "date": "2026-09-28",
+          "close": 228.4948
+        },
+        {
+          "date": "2026-09-29",
+          "close": 226.8474
+        },
+        {
+          "date": "2026-09-30",
+          "close": 228.0156
+        },
+        {
+          "date": "2026-10-01",
+          "close": 230.4916
+        },
+        {
+          "date": "2026-10-02",
+          "close": 233.5767
+        },
+        {
+          "date": "2026-10-05",
+          "close": 238.5188
+        },
+        {
+          "date": "2026-10-06",
+          "close": 238.8582
+        },
+        {
+          "date": "2026-10-07",
+          "close": 237.0911
+        },
+        {
+          "date": "2026-10-08",
+          "close": 230.1122
+        },
+        {
+          "date": "2026-10-09",
+          "close": 228.9141
+        },
+        {
+          "date": "2026-10-12",
+          "close": 225.9589
+        },
+        {
+          "date": "2026-10-13",
+          "close": 228.1553
+        },
+        {
+          "date": "2026-10-14",
+          "close": 220.9469
+        },
+        {
+          "date": "2026-10-15",
+          "close": 216.8833
+        },
+        {
+          "date": "2026-10-16",
+          "close": 213.7883
+        },
+        {
+          "date": "2026-10-19",
+          "close": 216.7436
+        },
+        {
+          "date": "2026-10-20",
+          "close": 216.1246
+        },
+        {
+          "date": "2026-10-21",
+          "close": 221.6158
+        },
+        {
+          "date": "2026-10-22",
+          "close": 211.8714
+        },
+        {
+          "date": "2026-10-23",
+          "close": 210.6234
+        },
+        {
+          "date": "2026-10-26",
+          "close": 215.6553
+        },
+        {
+          "date": "2026-10-27",
+          "close": 217.5922
+        },
+        {
+          "date": "2026-10-28",
+          "close": 215.0363
+        },
+        {
+          "date": "2026-10-29",
+          "close": 213.3191
+        },
+        {
+          "date": "2026-10-30",
+          "close": 204.3134
+        },
+        {
+          "date": "2026-11-02",
+          "close": 201.7376
+        },
+        {
+          "date": "2026-11-03",
+          "close": 206.3602
+        },
+        {
+          "date": "2026-11-04",
+          "close": 199.8107
+        },
+        {
+          "date": "2026-11-05",
+          "close": 181.3102
+        },
+        {
+          "date": "2026-11-06",
+          "close": 186.3422
+        },
+        {
+          "date": "2026-11-09",
+          "close": 178.3849
+        },
+        {
+          "date": "2026-11-10",
+          "close": 168.6205
+        },
+        {
+          "date": "2026-11-11",
+          "close": 173.4528
+        },
+        {
+          "date": "2026-11-12",
+          "close": 165.9248
+        },
+        {
+          "date": "2026-11-13",
+          "close": 162.5901
+        },
+        {
+          "date": "2026-11-16",
+          "close": 155.8908
+        },
+        {
+          "date": "2026-11-17",
+          "close": 155.2119
+        },
+        {
+          "date": "2026-11-18",
+          "close": 150.7191
+        },
+        {
+          "date": "2026-11-19",
+          "close": 145.7471
+        },
+        {
+          "date": "2026-11-20",
+          "close": 125.3297
+        },
+        {
+          "date": "2026-11-23",
+          "close": 164.7866
+        },
+        {
+          "date": "2026-11-24",
+          "close": 155.1321
+        },
+        {
+          "date": "2026-11-25",
+          "close": 149.0618
+        },
+        {
+          "date": "2026-11-27",
+          "close": 150.2499
+        },
+        {
+          "date": "2026-11-30",
+          "close": 152.3066
+        },
+        {
+          "date": "2026-12-01",
+          "close": 156.42
+        },
+        {
+          "date": "2026-12-02",
+          "close": 151.72
+        },
+        {
+          "date": "2026-12-03",
+          "close": 150.57
+        },
+        {
+          "date": "2026-12-04",
+          "close": 138.81
+        },
+        {
+          "date": "2026-12-07",
+          "close": 130.87
+        },
+        {
+          "date": "2026-12-08",
+          "close": 129.86
+        },
+        {
+          "date": "2026-12-09",
+          "close": 132.82
+        },
+        {
+          "date": "2026-12-10",
+          "close": 125.57
+        },
+        {
+          "date": "2026-12-11",
+          "close": 127.53
+        },
+        {
+          "date": "2026-12-14",
+          "close": 123.62
+        },
+        {
+          "date": "2026-12-15",
+          "close": 119.22
+        },
+        {
+          "date": "2026-12-16",
+          "close": 123.28
+        },
+        {
+          "date": "2026-12-17",
+          "close": 137.77
+        }
+      ],
+      "news": [
+        {
+          "title": "AMD Stock Jumped 22% Right After Lisa Su’s Planned Sale",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-jumped-22-lisa-133332132.html",
+          "publisher": "24/7 Wall St.",
+          "published_at": "2026-12-18T13:33:32+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Qualcomm's Latest Layoffs Expose a Bigger AI Challenge",
+          "url": "https://finance.yahoo.com/technology/ai/articles/qualcomms-latest-layoffs-expose-bigger-132723689.html",
+          "publisher": "GuruFocus.com",
+          "published_at": "2026-12-18T13:27:23+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Why Is Advanced Micro Devices Stock Falling Today?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-advanced-micro-devices-stock-132640681.html",
+          "publisher": "InvestorsHub",
+          "published_at": "2026-12-18T13:26:40+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Micron's Record Quarter Wasn't Enough",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/microns-record-quarter-wasnt-enough-132149720.html",
+          "publisher": "Motley Fool",
+          "published_at": "2026-12-18T13:21:49+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Prediction: Broadcom Will Become a $5 Trillion Company by 2029. Here’s the Math.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/prediction-broadcom-become-5-trillion-132002159.html",
+          "publisher": "Motley Fool",
+          "published_at": "2026-12-18T13:20:02+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        }
+      ],
+      "filings": [],
+      "errors": [
+        "SEC filings unavailable: HTTPError"
+      ],
+      "signal_score": 24,
+      "stance": "Cautious",
+      "risk_level": "high",
+      "rationale": [
+        "Price is below its 20-day trend.",
+        "Price is below its 50-day trend.",
+        "Twenty-session momentum is negative at -8.6%."
+      ],
+      "catalysts": [
+        {
+          "type": "earnings",
+          "date": "2027-02-24",
+          "label": "Earnings in 68 days"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "name": "MSFT",
+      "currency": "USD",
+      "price": 439.2,
+      "previous_close": 422.29,
+      "change_pct": 4.0044,
+      "return_5d_pct": -0.5435,
+      "return_20d_pct": -13.4257,
+      "ema20": 461.4631,
+      "ema50": 483.9543,
+      "rsi14": 37.1651,
+      "atr_pct": 3.5361,
+      "volume_ratio": 1.2487,
+      "volatility20_pct": 36.228,
+      "market_cap": 3261584737890.189,
+      "next_earnings": "2027-01-27",
+      "earnings_days": 40,
+      "chart": [
+        {
+          "date": "2026-09-24",
+          "close": 496.97
+        },
+        {
+          "date": "2026-09-25",
+          "close": 515.1748
+        },
+        {
+          "date": "2026-09-28",
+          "close": 508.2382
+        },
+        {
+          "date": "2026-09-29",
+          "close": 507.9787
+        },
+        {
+          "date": "2026-09-30",
+          "close": 511.9111
+        },
+        {
+          "date": "2026-10-01",
+          "close": 511.8113
+        },
+        {
+          "date": "2026-10-02",
+          "close": 516.5322
+        },
+        {
+          "date": "2026-10-05",
+          "close": 524.1674
+        },
+        {
+          "date": "2026-10-06",
+          "close": 528.2795
+        },
+        {
+          "date": "2026-10-07",
+          "close": 528.7386
+        },
+        {
+          "date": "2026-10-08",
+          "close": 521.6024
+        },
+        {
+          "date": "2026-10-09",
+          "close": 534.0384
+        },
+        {
+          "date": "2026-10-12",
+          "close": 540.1067
+        },
+        {
+          "date": "2026-10-13",
+          "close": 542.4022
+        },
+        {
+          "date": "2026-10-14",
+          "close": 532.661
+        },
+        {
+          "date": "2026-10-15",
+          "close": 538.4
+        },
+        {
+          "date": "2026-10-16",
+          "close": 528.03
+        },
+        {
+          "date": "2026-10-19",
+          "close": 532.4914
+        },
+        {
+          "date": "2026-10-20",
+          "close": 530.8445
+        },
+        {
+          "date": "2026-10-21",
+          "close": 531.9225
+        },
+        {
+          "date": "2026-10-22",
+          "close": 520.0754
+        },
+        {
+          "date": "2026-10-23",
+          "close": 523.4987
+        },
+        {
+          "date": "2026-10-26",
+          "close": 531.5731
+        },
+        {
+          "date": "2026-10-27",
+          "close": 530.3056
+        },
+        {
+          "date": "2026-10-28",
+          "close": 529.9862
+        },
+        {
+          "date": "2026-10-29",
+          "close": 529.1179
+        },
+        {
+          "date": "2026-10-30",
+          "close": 520.9037
+        },
+        {
+          "date": "2026-11-02",
+          "close": 506.1422
+        },
+        {
+          "date": "2026-11-03",
+          "close": 519.9855
+        },
+        {
+          "date": "2026-11-04",
+          "close": 554.7284
+        },
+        {
+          "date": "2026-11-05",
+          "close": 534.8967
+        },
+        {
+          "date": "2026-11-06",
+          "close": 529.587
+        },
+        {
+          "date": "2026-11-09",
+          "close": 544.1288
+        },
+        {
+          "date": "2026-11-10",
+          "close": 532.132
+        },
+        {
+          "date": "2026-11-11",
+          "close": 520.1252
+        },
+        {
+          "date": "2026-11-12",
+          "close": 521.9916
+        },
+        {
+          "date": "2026-11-13",
+          "close": 522.8699
+        },
+        {
+          "date": "2026-11-16",
+          "close": 516.9913
+        },
+        {
+          "date": "2026-11-17",
+          "close": 505.2639
+        },
+        {
+          "date": "2026-11-18",
+          "close": 507.31
+        },
+        {
+          "date": "2026-11-19",
+          "close": 498.3
+        },
+        {
+          "date": "2026-11-20",
+          "close": 484.52
+        },
+        {
+          "date": "2026-11-23",
+          "close": 492.5
+        },
+        {
+          "date": "2026-11-24",
+          "close": 496.13
+        },
+        {
+          "date": "2026-11-25",
+          "close": 489.93
+        },
+        {
+          "date": "2026-11-27",
+          "close": 492.85
+        },
+        {
+          "date": "2026-11-30",
+          "close": 487.2
+        },
+        {
+          "date": "2026-12-01",
+          "close": 475.46
+        },
+        {
+          "date": "2026-12-02",
+          "close": 476.54
+        },
+        {
+          "date": "2026-12-03",
+          "close": 467.11
+        },
+        {
+          "date": "2026-12-04",
+          "close": 450.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 458.57
+        },
+        {
+          "date": "2026-12-08",
+          "close": 476.88
+        },
+        {
+          "date": "2026-12-09",
+          "close": 457.89
+        },
+        {
+          "date": "2026-12-10",
+          "close": 441.6
+        },
+        {
+          "date": "2026-12-11",
+          "close": 439.91
+        },
+        {
+          "date": "2026-12-14",
+          "close": 428.19
+        },
+        {
+          "date": "2026-12-15",
+          "close": 422.28
+        },
+        {
+          "date": "2026-12-16",
+          "close": 422.29
+        },
+        {
+          "date": "2026-12-17",
+          "close": 439.2
+        }
+      ],
+      "news": [
+        {
+          "title": "Citi cuts Microsoft target on near-term headwinds, says shares attractive for 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cuts-microsoft-target-near-131514731.html",
+          "publisher": "Investing.com",
+          "published_at": "2026-12-18T13:15:14+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Amazon Stock: Can AWS Reach $1 Trillion In Time?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-aws-reach-1-131441715.html",
+          "publisher": "Trefis",
+          "published_at": "2026-12-18T13:14:41+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Microsoft (MSFT) Faces Lawsuit From Four States Over AI Safety",
+          "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-faces-lawsuit-four-131104783.html",
+          "publisher": "Simply Wall St.",
+          "published_at": "2026-12-18T13:11:04+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "SPY Rose 3% Thursday. Most Second Rallies Have Failed",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/spy-rose-3-thursday-most-131017974.html",
+          "publisher": "Trefis",
+          "published_at": "2026-12-18T13:10:17+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Rezolve AI Is Buying Time, But Can Its Stock Shake Off the Short Sellers?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rezolve-ai-buying-time-stock-131000224.html",
+          "publisher": "MarketBeat",
+          "published_at": "2026-12-18T13:10:00+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        }
+      ],
+      "filings": [],
+      "errors": [
+        "SEC filings unavailable: HTTPError"
+      ],
+      "signal_score": 20,
+      "stance": "Cautious",
+      "risk_level": "elevated",
+      "rationale": [
+        "Price is below its 20-day trend.",
+        "Price is below its 50-day trend.",
+        "Twenty-session momentum is negative at -13.4%."
+      ],
+      "catalysts": [
+        {
+          "type": "earnings",
+          "date": "2027-01-27",
+          "label": "Earnings in 40 days"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "ticker": "META",
+      "name": "META",
+      "currency": "USD",
+      "price": 703.8,
+      "previous_close": 677.91,
+      "change_pct": 3.8191,
+      "return_5d_pct": 8.4698,
+      "return_20d_pct": 14.2701,
+      "ema20": 651.7079,
+      "ema50": 646.734,
+      "rsi14": 63.48,
+      "atr_pct": 3.7767,
+      "volume_ratio": 1.0825,
+      "volatility20_pct": 51.5289,
+      "market_cap": 1799082562657.2832,
+      "next_earnings": "2027-01-27",
+      "earnings_days": 40,
+      "chart": [
+        {
+          "date": "2026-09-24",
+          "close": 776.9961
+        },
+        {
+          "date": "2026-09-25",
+          "close": 751.0858
+        },
+        {
+          "date": "2026-09-28",
+          "close": 715.0734
+        },
+        {
+          "date": "2026-09-29",
+          "close": 738.2256
+        },
+        {
+          "date": "2026-09-30",
+          "close": 724.6261
+        },
+        {
+          "date": "2026-10-01",
+          "close": 725.3755
+        },
+        {
+          "date": "2026-10-02",
+          "close": 727.5239
+        },
+        {
+          "date": "2026-10-05",
+          "close": 741.3333
+        },
+        {
+          "date": "2026-10-06",
+          "close": 738.3156
+        },
+        {
+          "date": "2026-10-07",
+          "close": 720.759
+        },
+        {
+          "date": "2026-10-08",
+          "close": 720.3394
+        },
+        {
+          "date": "2026-10-09",
+          "close": 718.121
+        },
+        {
+          "date": "2026-10-12",
+          "close": 742.3925
+        },
+        {
+          "date": "2026-10-13",
+          "close": 761.9176
+        },
+        {
+          "date": "2026-10-14",
+          "close": 736.9766
+        },
+        {
+          "date": "2026-10-15",
+          "close": 736.1572
+        },
+        {
+          "date": "2026-10-16",
+          "close": 708.7882
+        },
+        {
+          "date": "2026-10-19",
+          "close": 704.9012
+        },
+        {
+          "date": "2026-10-20",
+          "close": 693.7197
+        },
+        {
+          "date": "2026-10-21",
+          "close": 696.9872
+        },
+        {
+          "date": "2026-10-22",
+          "close": 648.3544
+        },
+        {
+          "date": "2026-10-23",
+          "close": 642.1292
+        },
+        {
+          "date": "2026-10-26",
+          "close": 630.0784
+        },
+        {
+          "date": "2026-10-27",
+          "close": 619.7163
+        },
+        {
+          "date": "2026-10-28",
+          "close": 612.0222
+        },
+        {
+          "date": "2026-10-29",
+          "close": 624.043
+        },
+        {
+          "date": "2026-10-30",
+          "close": 614.5203
+        },
+        {
+          "date": "2026-11-02",
+          "close": 606.2665
+        },
+        {
+          "date": "2026-11-03",
+          "close": 620.5557
+        },
+        {
+          "date": "2026-11-04",
+          "close": 629.5188
+        },
+        {
+          "date": "2026-11-05",
+          "close": 604.6179
+        },
+        {
+          "date": "2026-11-06",
+          "close": 609.684
+        },
+        {
+          "date": "2026-11-09",
+          "close": 640.8801
+        },
+        {
+          "date": "2026-11-10",
+          "close": 640.9001
+        },
+        {
+          "date": "2026-11-11",
+          "close": 628.2897
+        },
+        {
+          "date": "2026-11-12",
+          "close": 623.1337
+        },
+        {
+          "date": "2026-11-13",
+          "close": 641.1998
+        },
+        {
+          "date": "2026-11-16",
+          "close": 625.9315
+        },
+        {
+          "date": "2026-11-17",
+          "close": 618.3973
+        },
+        {
+          "date": "2026-11-18",
+          "close": 615.9092
+        },
+        {
+          "date": "2026-11-19",
+          "close": 595.7646
+        },
+        {
+          "date": "2026-11-20",
+          "close": 560.4116
+        },
+        {
+          "date": "2026-11-23",
+          "close": 597.1435
+        },
+        {
+          "date": "2026-11-24",
+          "close": 589.3695
+        },
+        {
+          "date": "2026-11-25",
+          "close": 609.4241
+        },
+        {
+          "date": "2026-11-27",
+          "close": 628.4796
+        },
+        {
+          "date": "2026-11-30",
+          "close": 632.9861
+        },
+        {
+          "date": "2026-12-01",
+          "close": 647.475
+        },
+        {
+          "date": "2026-12-02",
+          "close": 645.8063
+        },
+        {
+          "date": "2026-12-03",
+          "close": 627.0307
+        },
+        {
+          "date": "2026-12-04",
+          "close": 625.2221
+        },
+        {
+          "date": "2026-12-07",
+          "close": 650.103
+        },
+        {
+          "date": "2026-12-08",
+          "close": 660.1154
+        },
+        {
+          "date": "2026-12-09",
+          "close": 650.6726
+        },
+        {
+          "date": "2026-12-10",
+          "close": 648.8441
+        },
+        {
+          "date": "2026-12-11",
+          "close": 686.815
+        },
+        {
+          "date": "2026-12-14",
+          "close": 659.14
+        },
+        {
+          "date": "2026-12-15",
+          "close": 657.72
+        },
+        {
+          "date": "2026-12-16",
+          "close": 677.91
+        },
+        {
+          "date": "2026-12-17",
+          "close": 703.8
+        }
+      ],
+      "news": [
+        {
+          "title": "IAS Expands Meta Threads Measurement to Include Viewability and Invalid Traffic",
+          "url": "https://finance.yahoo.com/media-advertising/articles/ias-expands-meta-threads-measurement-133000257.html",
+          "publisher": "Business Wire",
+          "published_at": "2026-12-18T13:30:00+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "US Equity Futures Mostly Lower Pre-Bell as Tech Stock Rally Halts",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-125755097.html",
+          "publisher": "MT Newswires",
+          "published_at": "2026-12-18T12:57:55+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Meta Loses High Court Challenge Against Ofcom Over Online Safety Act Fees and Penalties",
+          "url": "https://finance.yahoo.com/media-advertising/articles/meta-loses-high-court-challenge-125122758.html",
+          "publisher": "InvestorsHub",
+          "published_at": "2026-12-18T12:51:22+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "AI Bubble Or Boom? Why The Answer May Lie In Token Economics.",
+          "url": "https://finance.yahoo.com/m/5ae1c472-e7c2-3e7e-a5ad-82db683d7ab8/ai-bubble-or-boom%3F-why-the.html",
+          "publisher": "Investor's Business Daily",
+          "published_at": "2026-12-18T12:34:02+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Update: Market Chatter: Meta Platforms Launches AI Limits for Employees to Curb Costs",
+          "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-meta-platforms-launches-115753383.html",
+          "publisher": "MT Newswires",
+          "published_at": "2026-12-18T11:57:53+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        }
+      ],
+      "filings": [],
+      "errors": [
+        "SEC filings unavailable: HTTPError"
+      ],
+      "setup_score": 92,
+      "thesis": [
+        "Price, 20-day EMA, and 50-day EMA are positively aligned.",
+        "One-month momentum is positive without being extreme.",
+        "RSI sits in the preferred momentum band."
+      ],
+      "entry_zone": [
+        695.83,
+        711.77
+      ],
+      "model_target": 783.54,
+      "model_stop": 663.93,
+      "modeled_upside_pct": 11.3,
+      "reward_risk_ratio": 2.0,
+      "horizon": "1-2 months",
+      "target_note": "Mechanical 3-ATR research scenario, bounded to 10-20%; not a forecast.",
+      "research_allocation_cap_pct": 3.5,
+      "risk_flags": [
+        "No mechanical risk flag"
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "name": "AVGO",
+      "currency": "USD",
+      "price": 389.05,
+      "previous_close": 360.68,
+      "change_pct": 7.8657,
+      "return_5d_pct": 20.5758,
+      "return_20d_pct": 9.8856,
+      "ema20": 339.0753,
+      "ema50": 338.9872,
+      "rsi14": 67.0423,
+      "atr_pct": 4.975,
+      "volume_ratio": 1.2404,
+      "volatility20_pct": 75.3874,
+      "market_cap": 1861205922284.0017,
+      "next_earnings": "2027-03-03",
+      "earnings_days": 75,
+      "chart": [
+        {
+          "date": "2026-09-24",
+          "close": 350.36
+        },
+        {
+          "date": "2026-09-25",
+          "close": 352.81
+        },
+        {
+          "date": "2026-09-28",
+          "close": 349.57
+        },
+        {
+          "date": "2026-09-29",
+          "close": 355.1
+        },
+        {
+          "date": "2026-09-30",
+          "close": 351.19
+        },
+        {
+          "date": "2026-10-01",
+          "close": 343.64
+        },
+        {
+          "date": "2026-10-02",
+          "close": 355.14
+        },
+        {
+          "date": "2026-10-05",
+          "close": 362.51
+        },
+        {
+          "date": "2026-10-06",
+          "close": 375.81
+        },
+        {
+          "date": "2026-10-07",
+          "close": 376.51
+        },
+        {
+          "date": "2026-10-08",
+          "close": 360.14
+        },
+        {
+          "date": "2026-10-09",
+          "close": 361.54
+        },
+        {
+          "date": "2026-10-12",
+          "close": 354.73
+        },
+        {
+          "date": "2026-10-13",
+          "close": 357.31
+        },
+        {
+          "date": "2026-10-14",
+          "close": 346.25
+        },
+        {
+          "date": "2026-10-15",
+          "close": 344.33
+        },
+        {
+          "date": "2026-10-16",
+          "close": 328.75
+        },
+        {
+          "date": "2026-10-19",
+          "close": 334.59
+        },
+        {
+          "date": "2026-10-20",
+          "close": 334.37
+        },
+        {
+          "date": "2026-10-21",
+          "close": 337.8
+        },
+        {
+          "date": "2026-10-22",
+          "close": 323.24
+        },
+        {
+          "date": "2026-10-23",
+          "close": 321.68
+        },
+        {
+          "date": "2026-10-26",
+          "close": 329.17
+        },
+        {
+          "date": "2026-10-27",
+          "close": 342.33
+        },
+        {
+          "date": "2026-10-28",
+          "close": 351.81
+        },
+        {
+          "date": "2026-10-29",
+          "close": 345.0
+        },
+        {
+          "date": "2026-10-30",
+          "close": 326.08
+        },
+        {
+          "date": "2026-11-02",
+          "close": 322.23
+        },
+        {
+          "date": "2026-11-03",
+          "close": 332.13
+        },
+        {
+          "date": "2026-11-04",
+          "close": 325.48
+        },
+        {
+          "date": "2026-11-05",
+          "close": 291.53
+        },
+        {
+          "date": "2026-11-06",
+          "close": 293.69
+        },
+        {
+          "date": "2026-11-09",
+          "close": 319.48
+        },
+        {
+          "date": "2026-11-10",
+          "close": 331.98
+        },
+        {
+          "date": "2026-11-11",
+          "close": 345.22
+        },
+        {
+          "date": "2026-11-12",
+          "close": 364.36
+        },
+        {
+          "date": "2026-11-13",
+          "close": 347.01
+        },
+        {
+          "date": "2026-11-16",
+          "close": 333.4
+        },
+        {
+          "date": "2026-11-17",
+          "close": 341.6
+        },
+        {
+          "date": "2026-11-18",
+          "close": 354.05
+        },
+        {
+          "date": "2026-11-19",
+          "close": 346.65
+        },
+        {
+          "date": "2026-11-20",
+          "close": 304.41
+        },
+        {
+          "date": "2026-11-23",
+          "close": 313.55
+        },
+        {
+          "date": "2026-11-24",
+          "close": 301.08
+        },
+        {
+          "date": "2026-11-25",
+          "close": 300.86
+        },
+        {
+          "date": "2026-11-27",
+          "close": 312.34
+        },
+        {
+          "date": "2026-11-30",
+          "close": 324.3
+        },
+        {
+          "date": "2026-12-01",
+          "close": 341.86
+        },
+        {
+          "date": "2026-12-02",
+          "close": 340.36
+        },
+        {
+          "date": "2026-12-03",
+          "close": 344.08
+        },
+        {
+          "date": "2026-12-04",
+          "close": 317.18
+        },
+        {
+          "date": "2026-12-07",
+          "close": 310.22
+        },
+        {
+          "date": "2026-12-08",
+          "close": 312.04
+        },
+        {
+          "date": "2026-12-09",
+          "close": 316.37
+        },
+        {
+          "date": "2026-12-10",
+          "close": 322.66
+        },
+        {
+          "date": "2026-12-11",
+          "close": 350.8
+        },
+        {
+          "date": "2026-12-14",
+          "close": 348.12
+        },
+        {
+          "date": "2026-12-15",
+          "close": 349.95
+        },
+        {
+          "date": "2026-12-16",
+          "close": 360.68
+        },
+        {
+          "date": "2026-12-17",
+          "close": 389.05
+        }
+      ],
+      "news": [
+        {
+          "title": "What Would A Short Seller Say About Astera Labs Stock?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/short-seller-astera-labs-stock-132957826.html",
+          "publisher": "Trefis",
+          "published_at": "2026-12-18T13:29:57+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Qualcomm's Latest Layoffs Expose a Bigger AI Challenge",
+          "url": "https://finance.yahoo.com/technology/ai/articles/qualcomms-latest-layoffs-expose-bigger-132723689.html",
+          "publisher": "GuruFocus.com",
+          "published_at": "2026-12-18T13:27:23+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Prediction: Broadcom Will Become a $5 Trillion Company by 2029. Here’s the Math.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/prediction-broadcom-become-5-trillion-132002159.html",
+          "publisher": "Motley Fool",
+          "published_at": "2026-12-18T13:20:02+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys",
+          "url": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-techs-fall.html",
+          "publisher": "Investor's Business Daily",
+          "published_at": "2026-12-18T13:04:25+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Wells Fargo Sees AMD Stock at $650, Names It a Top 2027 Pick",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-sees-amd-stock-130312105.html",
+          "publisher": "24/7 Wall St.",
+          "published_at": "2026-12-18T13:03:12+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        }
+      ],
+      "filings": [],
+      "errors": [
+        "SEC filings unavailable: HTTPError"
+      ],
+      "setup_score": 82,
+      "thesis": [
+        "Price, 20-day EMA, and 50-day EMA are positively aligned.",
+        "One-month momentum is positive without being extreme.",
+        "Volume is supporting the move."
+      ],
+      "entry_zone": [
+        383.24,
+        394.86
+      ],
+      "model_target": 447.12,
+      "model_stop": 360.02,
+      "modeled_upside_pct": 14.9,
+      "reward_risk_ratio": 2.0,
+      "horizon": "1-2 months",
+      "target_note": "Mechanical 3-ATR research scenario, bounded to 10-20%; not a forecast.",
+      "research_allocation_cap_pct": 2.4,
+      "risk_flags": [
+        "High daily range"
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "name": "AMZN",
+      "currency": "USD",
+      "price": 259.43,
+      "previous_close": 250.29,
+      "change_pct": 3.6518,
+      "return_5d_pct": 3.8177,
+      "return_20d_pct": -3.1038,
+      "ema20": 255.4067,
+      "ema50": 255.78,
+      "rsi14": 53.3035,
+      "atr_pct": 3.2577,
+      "volume_ratio": 1.0909,
+      "volatility20_pct": 36.8958,
+      "market_cap": 2805252391527.7896,
+      "next_earnings": "2027-02-04",
+      "earnings_days": 48,
+      "chart": [
+        {
+          "date": "2026-09-24",
+          "close": 249.38
+        },
+        {
+          "date": "2026-09-25",
+          "close": 249.67
+        },
+        {
+          "date": "2026-09-28",
+          "close": 246.15
+        },
+        {
+          "date": "2026-09-29",
+          "close": 246.67
+        },
+        {
+          "date": "2026-09-30",
+          "close": 249.15
+        },
+        {
+          "date": "2026-10-01",
+          "close": 248.23
+        },
+        {
+          "date": "2026-10-02",
+          "close": 251.52
+        },
+        {
+          "date": "2026-10-05",
+          "close": 251.4
+        },
+        {
+          "date": "2026-10-06",
+          "close": 256.29
+        },
+        {
+          "date": "2026-10-07",
+          "close": 259.92
+        },
+        {
+          "date": "2026-10-08",
+          "close": 254.06
+        },
+        {
+          "date": "2026-10-09",
+          "close": 262.43
+        },
+        {
+          "date": "2026-10-12",
+          "close": 259.53
+        },
+        {
+          "date": "2026-10-13",
+          "close": 258.58
+        },
+        {
+          "date": "2026-10-14",
+          "close": 254.08
+        },
+        {
+          "date": "2026-10-15",
+          "close": 254.76
+        },
+        {
+          "date": "2026-10-16",
+          "close": 250.0
+        },
+        {
+          "date": "2026-10-19",
+          "close": 262.45
+        },
+        {
+          "date": "2026-10-20",
+          "close": 262.63
+        },
+        {
+          "date": "2026-10-21",
+          "close": 262.37
+        },
+        {
+          "date": "2026-10-22",
+          "close": 250.38
+        },
+        {
+          "date": "2026-10-23",
+          "close": 248.0
+        },
+        {
+          "date": "2026-10-26",
+          "close": 249.09
+        },
+        {
+          "date": "2026-10-27",
+          "close": 253.1
+        },
+        {
+          "date": "2026-10-28",
+          "close": 254.6
+        },
+        {
+          "date": "2026-10-29",
+          "close": 243.79
+        },
+        {
+          "date": "2026-10-30",
+          "close": 240.35
+        },
+        {
+          "date": "2026-11-02",
+          "close": 245.63
+        },
+        {
+          "date": "2026-11-03",
+          "close": 250.69
+        },
+        {
+          "date": "2026-11-04",
+          "close": 266.03
+        },
+        {
+          "date": "2026-11-05",
+          "close": 260.21
+        },
+        {
+          "date": "2026-11-06",
+          "close": 259.3
+        },
+        {
+          "date": "2026-11-09",
+          "close": 266.93
+        },
+        {
+          "date": "2026-11-10",
+          "close": 270.87
+        },
+        {
+          "date": "2026-11-11",
+          "close": 266.17
+        },
+        {
+          "date": "2026-11-12",
+          "close": 267.44
+        },
+        {
+          "date": "2026-11-13",
+          "close": 266.66
+        },
+        {
+          "date": "2026-11-16",
+          "close": 257.75
+        },
+        {
+          "date": "2026-11-17",
+          "close": 257.89
+        },
+        {
+          "date": "2026-11-18",
+          "close": 267.74
+        },
+        {
+          "date": "2026-11-19",
+          "close": 257.37
+        },
+        {
+          "date": "2026-11-20",
+          "close": 246.82
+        },
+        {
+          "date": "2026-11-23",
+          "close": 255.39
+        },
+        {
+          "date": "2026-11-24",
+          "close": 252.29
+        },
+        {
+          "date": "2026-11-25",
+          "close": 244.43
+        },
+        {
+          "date": "2026-11-27",
+          "close": 254.12
+        },
+        {
+          "date": "2026-11-30",
+          "close": 258.74
+        },
+        {
+          "date": "2026-12-01",
+          "close": 262.48
+        },
+        {
+          "date": "2026-12-02",
+          "close": 262.47
+        },
+        {
+          "date": "2026-12-03",
+          "close": 258.78
+        },
+        {
+          "date": "2026-12-04",
+          "close": 254.52
+        },
+        {
+          "date": "2026-12-07",
+          "close": 255.26
+        },
+        {
+          "date": "2026-12-08",
+          "close": 259.43
+        },
+        {
+          "date": "2026-12-09",
+          "close": 257.55
+        },
+        {
+          "date": "2026-12-10",
+          "close": 249.89
+        },
+        {
+          "date": "2026-12-11",
+          "close": 252.39
+        },
+        {
+          "date": "2026-12-14",
+          "close": 253.28
+        },
+        {
+          "date": "2026-12-15",
+          "close": 250.87
+        },
+        {
+          "date": "2026-12-16",
+          "close": 250.29
+        },
+        {
+          "date": "2026-12-17",
+          "close": 259.43
+        }
+      ],
+      "news": [
+        {
+          "title": "Amazon Stock: Can AWS Reach $1 Trillion In Time?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-aws-reach-1-131441715.html",
+          "publisher": "Trefis",
+          "published_at": "2026-12-18T13:14:41+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Seraphina Files Lawsuit Against Codeage for False Advertising, Alleging that Codeage's Liposomal C15:0+ Contains Little to No Detectable C15:0",
+          "url": "https://finance.yahoo.com/healthcare/articles/seraphina-files-lawsuit-against-codeage-130000150.html",
+          "publisher": "PR Newswire",
+          "published_at": "2026-12-18T13:00:00+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Market Chatter: Netflix, Amazon and Disney Face Potential EU Streaming Rule Changes Targeting UK Production Loophole",
+          "url": "https://finance.yahoo.com/media-advertising/articles/market-chatter-netflix-amazon-disney-125155941.html",
+          "publisher": "MT Newswires",
+          "published_at": "2026-12-18T12:51:55+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "AI Bubble Or Boom? Why The Answer May Lie In Token Economics.",
+          "url": "https://finance.yahoo.com/m/5ae1c472-e7c2-3e7e-a5ad-82db683d7ab8/ai-bubble-or-boom%3F-why-the.html",
+          "publisher": "Investor's Business Daily",
+          "published_at": "2026-12-18T12:34:02+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "The Morning Risk Report: Lutnick Faces Bipartisan Grilling",
+          "url": "https://finance.yahoo.com/m/0bee8222-b658-342d-9caf-71c06beb6210/the-morning-risk-report%3A.html",
+          "publisher": "The Wall Street Journal",
+          "published_at": "2026-12-18T12:31:00+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        }
+      ],
+      "filings": [],
+      "errors": [
+        "SEC filings unavailable: HTTPError"
+      ],
+      "setup_score": 64,
+      "thesis": [
+        "Price remains above the intermediate trend.",
+        "RSI sits in the preferred momentum band."
+      ],
+      "entry_zone": [
+        256.89,
+        261.97
+      ],
+      "model_target": 285.37,
+      "model_stop": 246.75,
+      "modeled_upside_pct": 10.0,
+      "reward_risk_ratio": 2.05,
+      "horizon": "1-2 months",
+      "target_note": "Mechanical 3-ATR research scenario, bounded to 10-20%; not a forecast.",
+      "research_allocation_cap_pct": 4.9,
+      "risk_flags": [
+        "No mechanical risk flag"
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "name": "TSLA",
+      "currency": "USD",
+      "price": 376.03,
+      "previous_close": 363.56,
+      "change_pct": 3.43,
+      "return_5d_pct": 8.095,
+      "return_20d_pct": -2.0041,
+      "ema20": 375.9323,
+      "ema50": 377.8191,
+      "rsi14": 49.416,
+      "atr_pct": 4.8991,
+      "volume_ratio": 0.7358,
+      "volatility20_pct": 71.7621,
+      "market_cap": 1486355565609.236,
+      "next_earnings": "2027-01-27",
+      "earnings_days": 40,
+      "chart": [
+        {
+          "date": "2026-09-24",
+          "close": 377.94
+        },
+        {
+          "date": "2026-09-25",
+          "close": 372.11
+        },
+        {
+          "date": "2026-09-28",
+          "close": 357.45
+        },
+        {
+          "date": "2026-09-29",
+          "close": 352.84
+        },
+        {
+          "date": "2026-09-30",
+          "close": 354.81
+        },
+        {
+          "date": "2026-10-01",
+          "close": 354.11
+        },
+        {
+          "date": "2026-10-02",
+          "close": 370.59
+        },
+        {
+          "date": "2026-10-05",
+          "close": 378.73
+        },
+        {
+          "date": "2026-10-06",
+          "close": 380.68
+        },
+        {
+          "date": "2026-10-07",
+          "close": 377.81
+        },
+        {
+          "date": "2026-10-08",
+          "close": 375.0
+        },
+        {
+          "date": "2026-10-09",
+          "close": 382.7
+        },
+        {
+          "date": "2026-10-12",
+          "close": 378.03
+        },
+        {
+          "date": "2026-10-13",
+          "close": 375.23
+        },
+        {
+          "date": "2026-10-14",
+          "close": 367.16
+        },
+        {
+          "date": "2026-10-15",
+          "close": 362.44
+        },
+        {
+          "date": "2026-10-16",
+          "close": 354.72
+        },
+        {
+          "date": "2026-10-19",
+          "close": 368.06
+        },
+        {
+          "date": "2026-10-20",
+          "close": 373.71
+        },
+        {
+          "date": "2026-10-21",
+          "close": 386.47
+        },
+        {
+          "date": "2026-10-22",
+          "close": 374.58
+        },
+        {
+          "date": "2026-10-23",
+          "close": 372.22
+        },
+        {
+          "date": "2026-10-26",
+          "close": 391.62
+        },
+        {
+          "date": "2026-10-27",
+          "close": 407.46
+        },
+        {
+          "date": "2026-10-28",
+          "close": 404.22
+        },
+        {
+          "date": "2026-10-29",
+          "close": 403.3
+        },
+        {
+          "date": "2026-10-30",
+          "close": 399.81
+        },
+        {
+          "date": "2026-11-02",
+          "close": 403.82
+        },
+        {
+          "date": "2026-11-03",
+          "close": 398.5
+        },
+        {
+          "date": "2026-11-04",
+          "close": 385.19
+        },
+        {
+          "date": "2026-11-05",
+          "close": 343.69
+        },
+        {
+          "date": "2026-11-06",
+          "close": 358.22
+        },
+        {
+          "date": "2026-11-09",
+          "close": 378.05
+        },
+        {
+          "date": "2026-11-10",
+          "close": 379.78
+        },
+        {
+          "date": "2026-11-11",
+          "close": 390.84
+        },
+        {
+          "date": "2026-11-12",
+          "close": 397.45
+        },
+        {
+          "date": "2026-11-13",
+          "close": 390.22
+        },
+        {
+          "date": "2026-11-16",
+          "close": 379.74
+        },
+        {
+          "date": "2026-11-17",
+          "close": 380.11
+        },
+        {
+          "date": "2026-11-18",
+          "close": 383.72
+        },
+        {
+          "date": "2026-11-19",
+          "close": 374.41
+        },
+        {
+          "date": "2026-11-20",
+          "close": 345.82
+        },
+        {
+          "date": "2026-11-23",
+          "close": 385.46
+        },
+        {
+          "date": "2026-11-24",
+          "close": 384.68
+        },
+        {
+          "date": "2026-11-25",
+          "close": 380.14
+        },
+        {
+          "date": "2026-11-27",
+          "close": 400.0
+        },
+        {
+          "date": "2026-11-30",
+          "close": 413.73
+        },
+        {
+          "date": "2026-12-01",
+          "close": 424.46
+        },
+        {
+          "date": "2026-12-02",
+          "close": 424.59
+        },
+        {
+          "date": "2026-12-03",
+          "close": 424.76
+        },
+        {
+          "date": "2026-12-04",
+          "close": 410.65
+        },
+        {
+          "date": "2026-12-07",
+          "close": 368.12
+        },
+        {
+          "date": "2026-12-08",
+          "close": 364.7
+        },
+        {
+          "date": "2026-12-09",
+          "close": 349.02
+        },
+        {
+          "date": "2026-12-10",
+          "close": 347.87
+        },
+        {
+          "date": "2026-12-11",
+          "close": 349.17
+        },
+        {
+          "date": "2026-12-14",
+          "close": 362.57
+        },
+        {
+          "date": "2026-12-15",
+          "close": 366.18
+        },
+        {
+          "date": "2026-12-16",
+          "close": 363.56
+        },
+        {
+          "date": "2026-12-17",
+          "close": 376.03
+        }
+      ],
+      "news": [
+        {
+          "title": "Tesla Halts Cybercab Service After Driverless Taxi Crashes Into Roadside Barrier",
+          "url": "https://finance.yahoo.com/technology/ai/articles/tesla-halts-cybercab-driverless-taxi-131925000.html",
+          "publisher": "GuruFocus.com",
+          "published_at": "2026-12-18T13:19:25+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Seaport Global Securities Adjusts Tesla Price Target to $483 From $475",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/seaport-global-securities-adjusts-tesla-130059965.html",
+          "publisher": "MT Newswires",
+          "published_at": "2026-12-18T13:00:59+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "EVDANCE Launches Side-Exit NACS Wall Chargers as Christmas Approaches, Offering 25% Holiday Savings",
+          "url": "https://finance.yahoo.com/energy/articles/evdance-launches-side-exit-nacs-130000009.html",
+          "publisher": "GlobeNewswire",
+          "published_at": "2026-12-18T13:00:00+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "3 Stocks Ride on SpaceX's Sunday Launch, and TD Cowen Still Sees 47% Upside",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-ride-spacexs-sunday-124831995.html",
+          "publisher": "BeInCrypto",
+          "published_at": "2026-12-18T12:48:31+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        },
+        {
+          "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
+          "url": "https://finance.yahoo.com/m/1ac7f628-c74c-3eb9-afda-23c88476d978/tesla-cybercab-crash-is-a.html",
+          "publisher": "Barrons.com",
+          "published_at": "2026-12-18T12:18:00+00:00",
+          "source_type": "company-news",
+          "region": "US",
+          "topic": "company",
+          "summary": null
+        }
+      ],
+      "filings": [],
+      "errors": [
+        "SEC filings unavailable: HTTPError"
+      ],
+      "setup_score": 37,
+      "thesis": [
+        "Price is below the 50-day trend.",
+        "RSI sits in the preferred momentum band."
+      ],
+      "entry_zone": [
+        370.5,
+        381.56
+      ],
+      "model_target": 431.3,
+      "model_stop": 348.4,
+      "modeled_upside_pct": 14.7,
+      "reward_risk_ratio": 2.0,
+      "horizon": "1-2 months",
+      "target_note": "Mechanical 3-ATR research scenario, bounded to 10-20%; not a forecast.",
+      "research_allocation_cap_pct": 2.5,
+      "risk_flags": [
+        "High daily range"
+      ]
+    },
+    {
+      "ticker": "TSM",
+      "name": "TSM",
+      "currency": "USD",
+      "price": 357.07,
+      "previous_close": 333.4,
+      "change_pct": 7.0996,
+      "return_5d_pct": 10.1184,
+      "return_20d_pct": -1.2239,
+      "ema20": 349.1859,
+      "ema50": 375.283,
+      "rsi14": 50.2148,
+      "atr_pct": 4.9052,
+      "volume_ratio": 0.9383,
+      "volatility20_pct": 80.6635,
+      "market_cap": 1851933949954.4429,
+      "next_earnings": "2027-01-14",
+      "earnings_days": 27,
+      "chart": [
+        {
+          "date": "2026-09-24",
+          "close": 449.7494
+        },
+        {
+          "date": "2026-09-25",
+          "close": 449.211
+        },
+        {
+          "date": "2026-09-28",
+          "close": 451.474
+        },
+        {
+          "date": "2026-09-29",
+          "close": 455.5214
+        },
+        {
+          "date": "2026-09-30",
+          "close": 454.7737
+        },
+        {
+          "date": "2026-10-01",
+          "close": 457.7744
+        },
+        {
+          "date": "2026-10-02",
+          "close": 471.3122
+        },
+        {
+          "date": "2026-10-05",
+          "close": 484.2918
+        },
+        {
+          "date": "2026-10-06",
+          "close": 480.8026
+        },
+        {
+          "date": "2026-10-07",
+          "close": 470.734
+        },
+        {
+          "date": "2026-10-08",
+          "close": 456.5681
+        },
+        {
+          "date": "2026-10-09",
+          "close": 451.9027
+        },
+        {
+          "date": "2026-10-12",
+          "close": 442.9705
+        },
+        {
+          "date": "2026-10-13",
+          "close": 443.7381
+        },
+        {
+          "date": "2026-10-14",
+          "close": 428.665
+        },
+        {
+          "date": "2026-10-15",
+          "close": 420.9391
+        },
+        {
+          "date": "2026-10-16",
+          "close": 411.329
+        },
+        {
+          "date": "2026-10-19",
+          "close": 418.9154
+        },
+        {
+          "date": "2026-10-20",
+          "close": 423.7603
+        },
+        {
+          "date": "2026-10-21",
+          "close": 430.5492
+        },
+        {
+          "date": "2026-10-22",
+          "close": 411.0698
+        },
+        {
+          "date": "2026-10-23",
+          "close": 417.2107
+        },
+        {
+          "date": "2026-10-26",
+          "close": 423.0525
+        },
+        {
+          "date": "2026-10-27",
+          "close": 435.5137
+        },
+        {
+          "date": "2026-10-28",
+          "close": 438.1455
+        },
+        {
+          "date": "2026-10-29",
+          "close": 430.4694
+        },
+        {
+          "date": "2026-10-30",
+          "close": 404.8691
+        },
+        {
+          "date": "2026-11-02",
+          "close": 397.3924
+        },
+        {
+          "date": "2026-11-03",
+          "close": 403.5433
+        },
+        {
+          "date": "2026-11-04",
+          "close": 394.5214
+        },
+        {
+          "date": "2026-11-05",
+          "close": 352.0038
+        },
+        {
+          "date": "2026-11-06",
+          "close": 374.2744
+        },
+        {
+          "date": "2026-11-09",
+          "close": 387.4135
+        },
+        {
+          "date": "2026-11-10",
+          "close": 395.2491
+        },
+        {
+          "date": "2026-11-11",
+          "close": 412.0667
+        },
+        {
+          "date": "2026-11-12",
+          "close": 404.2311
+        },
+        {
+          "date": "2026-11-13",
+          "close": 397.4921
+        },
+        {
+          "date": "2026-11-16",
+          "close": 372.2906
+        },
+        {
+          "date": "2026-11-17",
+          "close": 358.5733
+        },
+        {
+          "date": "2026-11-18",
+          "close": 361.4942
+        },
+        {
+          "date": "2026-11-19",
+          "close": 350.9969
+        },
+        {
+          "date": "2026-11-20",
+          "close": 317.7205
+        },
+        {
+          "date": "2026-11-23",
+          "close": 362.4712
+        },
+        {
+          "date": "2026-11-24",
+          "close": 348.1159
+        },
+        {
+          "date": "2026-11-25",
+          "close": 341.2772
+        },
+        {
+          "date": "2026-11-27",
+          "close": 352.243
+        },
+        {
+          "date": "2026-11-30",
+          "close": 364.2357
+        },
+        {
+          "date": "2026-12-01",
+          "close": 377.1455
+        },
+        {
+          "date": "2026-12-02",
+          "close": 369.4594
+        },
+        {
+          "date": "2026-12-03",
+          "close": 374.8825
+        },
+        {
+          "date": "2026-12-04",
+          "close": 357.2973
+        },
+        {
+          "date": "2026-12-07",
+          "close": 339.7419
+        },
+        {
+          "date": "2026-12-08",
+          "close": 336.5918
+        },
+        {
+          "date": "2026-12-09",
+          "close": 340.37
+        },
+        {
+          "date": "2026-12-10",
+          "close": 324.26
+        },
+        {
+          "date": "2026-12-11",
+          "close": 330.97
+        },
+        {
+          "date": "2026-12-14",
+          "close": 323.2
+        },
+        {
+          "date": "2026-12-15",
+          "close": 317.41
+        },
+        {
+          "date": "2026-12-16",
+          "close": 333.4
+        },
+        {
+          "date": "2026-12-17",
+          "close": 357.07
+        }
+      ],
+      "news": [],
+      "filings": [],
+      "errors": [],
+      "setup_score": 37,
+      "thesis": [
+        "Price is below the 50-day trend.",
+        "RSI sits in the preferred momentum band."
+      ],
+      "entry_zone": [
+        351.82,
+        362.32
+      ],
+      "model_target": 409.61,
+      "model_stop": 330.8,
+      "modeled_upside_pct": 14.7,
+      "reward_risk_ratio": 2.0,
+      "horizon": "1-2 months",
+      "target_note": "Mechanical 3-ATR research scenario, bounded to 10-20%; not a forecast.",
+      "research_allocation_cap_pct": 2.2,
+      "risk_flags": [
+        "High daily range"
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "id": "market-data",
+      "label": "Market and news collector",
+      "status": "complete",
+      "duration_ms": 2662,
+      "summary": "Collected 15/15 price snapshots."
+    },
+    {
+      "id": "sec-filings",
+      "label": "SEC filings collector",
+      "status": "complete",
+      "duration_ms": 1384,
+      "summary": "Linked 0 recent filing(s)."
+    },
+    {
+      "id": "global-market-pulse",
+      "label": "Global overnight market collector",
+      "status": "complete",
+      "duration_ms": 586,
+      "summary": "Collected 10/10 overnight indicators."
+    },
+    {
+      "id": "headline-feeds",
+      "label": "International and video feed collector",
+      "status": "complete",
+      "duration_ms": 99,
+      "summary": "Indexed 54 headlines from 6/6 feeds."
+    },
+    {
+      "id": "portfolio-monitor",
+      "label": "Portfolio monitor",
+      "status": "complete",
+      "duration_ms": 2,
+      "summary": "Scored 10 holdings and raised 7 alert(s)."
+    },
+    {
+      "id": "mega-cap-screener",
+      "label": "Mega-cap screener",
+      "status": "complete",
+      "duration_ms": 1,
+      "summary": "Ranked 5 mega-cap candidate(s)."
+    },
+    {
+      "id": "risk-auditor",
+      "label": "Risk auditor",
+      "status": "complete",
+      "duration_ms": 0,
+      "summary": "Portfolio risk classified as high."
+    },
+    {
+      "id": "intelligence-triage",
+      "label": "Source triage and deduplication",
+      "status": "complete",
+      "duration_ms": 11,
+      "summary": "Reduced the scan to 50 source-linked items; 3 are high priority."
+    },
+    {
+      "id": "lead-synthesizer",
+      "label": "Lead synthesizer",
+      "status": "complete",
+      "duration_ms": 0,
+      "summary": "3 high-priority source items need review before the open."
+    },
+    {
+      "id": "quality-controller",
+      "label": "Quality controller",
+      "status": "complete",
+      "duration_ms": 0,
+      "summary": "Data quality score 100/100."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Yahoo Finance via yfinance",
+      "url": "https://ranaroussi.github.io/yfinance/",
+      "cost": "Free; personal research use only",
+      "covers": "Prices, market cap, earnings dates, news search"
+    },
+    {
+      "name": "SEC EDGAR",
+      "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+      "cost": "Free; no API key",
+      "covers": "Recent company filings"
+    },
+    {
+      "name": "YouTube channel Atom feeds",
+      "url": "https://developers.google.com/youtube/v3/guides/push_notifications",
+      "cost": "Free; no API key",
+      "covers": "Recent video titles, links, and feed-provided descriptions"
+    },
+    {
+      "name": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/rss/feed/nar",
+      "cost": "Free RSS/Atom; personal research",
+      "covers": "Asia · asia-markets · headlines and feed-provided descriptions"
+    },
+    {
+      "name": "CNA Asia",
+      "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511",
+      "cost": "Free RSS/Atom; personal research",
+      "covers": "Asia · asia-markets · headlines and feed-provided descriptions"
+    },
+    {
+      "name": "CNA Business",
+      "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
+      "cost": "Free RSS/Atom; personal research",
+      "covers": "Asia · business · headlines and feed-provided descriptions"
+    },
+    {
+      "name": "CNBC Television on YouTube",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvJJ_dzjViJCoLf5uKUTwoA",
+      "cost": "Free RSS/Atom; personal research",
+      "covers": "Global · markets · headlines and feed-provided descriptions"
+    },
+    {
+      "name": "Bloomberg Television on YouTube",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg",
+      "cost": "Free RSS/Atom; personal research",
+      "covers": "Global · markets · headlines and feed-provided descriptions"
+    },
+    {
+      "name": "Yahoo Finance on YouTube",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCEAZeUIeJs0IjQiqTCdVSIg",
+      "cost": "Free RSS/Atom; personal research",
+      "covers": "US · markets · headlines and feed-provided descriptions"
+    }
+  ]
+}
